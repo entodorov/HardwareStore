@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CPU Image Gallery</title>
+    <style>
+        body {
+            background-color: rgb(255, 255, 255);
+        }
+
+        .view-container {}
+
+        .product-name {
+            margin-left: 10%;
+            font-family: "Open Sans", Helvetica, Arial, sans-serif;
+            font-size: 14px;
+        }
+
+
+        .product-img-info-cart {
+            display: flex;
+            width: 100%;
+
+        }
+
+        .product-img-info {
+            display: flex;
+            width: 65%;
+            /* flex-direction: row; */
+        }
+
+        .image-gallery {
+            position: relative;
+            width: 70%;
+            background-color: white;
+            height: 80vh;
+            margin-left: 8%;
+            width: fit-content;
+
+        }
+
+        .image-gallery .main-image {
+            /* margin-left: 20px; */
+        }
+
+        .image-gallery .main-image img {
+
+            max-height: 60vh;
+            width: 35vw;
+            transition: opacity 0.3s ease;
+        }
+
+        .image-gallery .thumbnails {
+            /* display: flex;
+        justify-content: center; */
+            margin-left: 5%;
+
+        }
+
+        .image-gallery .thumbnails img {
+            max-width: 10vw;
+            max-height: 10vh;
+            /* Thumbnails size */
+            opacity: 0.6;
+            transition: opacity 0.3s ease;
+            cursor: pointer;
+        }
+
+        .image-gallery .thumbnails img:hover {
+            opacity: 1;
+        }
+
+
+
+
+
+
+        .product-card {
+            font-family: Arial, sans-serif;
+            width: 25%;
+            padding: 20px;
+            margin-left: 4%;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            background-color: white;
+        }
+
+        .product-card .price {
+            color: red;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .product-card button {
+            width: 100%;
+            padding: 15px;
+            /* Increased padding */
+            border: none;
+            border-radius: 5px;
+            color: white;
+            cursor: pointer;
+            font-size: 18px;
+            /* Larger font size */
+            margin-top: 10px;
+            transition: transform 0.2s;
+            /* Smooth transform effect */
+        }
+
+        .product-card .add-to-cart {
+            background-color: blue;
+        }
+
+        .product-card .see-cart {
+            background: linear-gradient(to right, blue, red);
+            /* Fancy gradient */
+        }
+
+        .product-card button:hover {
+            transform: scale(1.05);
+            /* Button grows when hovered */
+        }
+
+        .product-card .cart-icon {
+            margin-right: 5px;
+        }
+
+
+
+
+        .info {
+            display: flex;
+            flex-direction: column;
+            justify-content: end;
+            width: fit-content;
+            padding: 0 15px;
+            background-color: #ffffff;
+            flex-grow: 1;
+
+        }
+
+        .info2 {
+            display: none;
+        }
+
+        @media only screen and (max-width: 1200px) {
+            .info {
+                display: none;
+            }
+
+            .product-img-info {
+                width: 50%;
+                margin-left: 5%;
+            }
+
+            .product-card {
+                width: 30%;
+            }
+
+
+
+
+            .info2 {
+            display: flex;
+            flex-direction: column;
+            
+            width: fit-content;
+            padding: 0 15px;
+            background-color: #ffffff;
+            /* flex-grow: 1; */
+
+        }
+        .info2 table {
+            width: 80%;
+            margin: auto;
+            margin-top: 25px;
+        }
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-family: "Open Sans", Helvetica, Arial, sans-serif;
+            font-size: 18px;
+        }
+
+        th {
+            background-color: #f2f2f2;
+            text-align: left;
+            padding: 8px;
+        }
+
+        td,
+        th {
+            border: 1px solid #ddd;
+            padding: 15px;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+
+
+        th {
+            padding-top: 20px;
+            padding-bottom: 20px;
+            text-align: left;
+            background-color: #5c5e5c;
+            color: white;
+        }
+
+
+
+
+
+        .description {
+            width: 100%;
+            margin-top: 60px;
+            font-family: "Open Sans", Helvetica, Arial, sans-serif;
+            font-size: 18px;
+        }
+
+        .description .h {
+            color: #ffffff;
+            font-size: 28px;
+            background-color: rgb(91, 133, 247);
+
+        }
+
+        .description h {
+            margin-left: 3%;
+        }
+
+        .description .p {
+            width: 65%;
+            margin-left: 5%;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="view-container">
+        <div class="product-name">
+            <h1>AMD ryzen 5 5600x 6 cores 12 Threads 2,8 ghz</h1>
+        </div>
+        <div class="product-img-info-cart">
+            <div class="product-img-info">
+                <div class="image-gallery">
+                    <div class="main-image">
+                        <img src="img/AMDRyzen5.png" id="main-image" alt="AMD Ryzen 5">
+                    </div>
+                    <div class="thumbnails">
+                        <img src="img/AMDRyzen5.png" onMouseOver="hoverImageChange('AMD Ryzen 5', 'img/AMDRyzen5.png')"
+                            alt="AMD Ryzen 5">
+                        <img src="img/AMDRyzen7.jpg" onMouseOver="hoverImageChange('AMD Ryzen 7', 'img/AMDRyzen7.jpg')"
+                            alt="AMD Ryzen 7">
+                        <img src="img/AMDRyzen9.webp"
+                            onMouseOver="hoverImageChange('AMD Ryzen 9', 'img/AMDRyzen9.webp')" alt="AMD Ryzen 9">
+                    </div>
+                </div>
+                <div class="info">
+                    <table>
+                        <tr>
+                            <th colspan="2">ХАРАКТЕРИСТИКИ</th>
+                        </tr>
+                        <tr>
+                            <td>Cache памет</td>
+                            <td>144MB</td>
+                        </tr>
+                        <tr>
+                            <td>Socket</td>
+                            <td>AM5</td>
+                        </tr>
+                        <tr>
+                            <td>Честота процесор (MHz)</td>
+                            <td>4.2 GHz</td>
+                        </tr>
+                        <tr>
+                            <td>Turbo Boost до</td>
+                            <td>5.7 GHz</td>
+                        </tr>
+                        <tr>
+                            <td>Брой ядра</td>
+                            <td>16</td>
+                        </tr>
+                        <tr>
+                            <td>Брой нишки</td>
+                            <td>32</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+
+
+
+
+
+            <div class="product-card">
+                <div class="price">1.395<sup>90</sup> лв.</div>
+                <button class="add-to-cart">
+                    <span class="cart-icon">🛒</span>
+                    Добави в количката
+                </button>
+                <button class="see-cart">
+                    🛒 See Cart
+                </button>
+            </div>
+        </div>
+
+
+        <div class="description">
+            <div class="h">
+                <h>Описание</h>
+            </div>
+            <div class="p">
+                <P>Един от най-добрите процесори за игри с технология AMD 3D V-Cache™ за още по-голяма производителност
+
+                    16-ядрен процесор, който може да направи всичко, с невероятна производителност от AMD за
+                    най-взискателните геймъри и творци. В допълнение, насладете се на предимствата на най-новото
+                    поколение технология AMD 3D V-Cache™ за намалено забавяне и още повече производителност в игрите.
+                </P>
+            </div>
+        </div>
+        <div class="description info2">
+            <div class="h">
+                <h>Характеристики</h>
+            </div>
+            <table>
+                
+                <tr>
+                    <td>Cache памет</td>
+                    <td>144MB</td>
+                </tr>
+                <tr>
+                    <td>Socket</td>
+                    <td>AM5</td>
+                </tr>
+                <tr>
+                    <td>Честота процесор (MHz)</td>
+                    <td>4.2 GHz</td>
+                </tr>
+                <tr>
+                    <td>Turbo Boost до</td>
+                    <td>5.7 GHz</td>
+                </tr>
+                <tr>
+                    <td>Брой ядра</td>
+                    <td>16</td>
+                </tr>
+                <tr>
+                    <td>Брой нишки</td>
+                    <td>32</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+
+
+
+
+    <script>
+        function hoverImageChange(model, src) {
+            var mainImage = document.getElementById('main-image');
+            mainImage.src = src;
+            document.getElementById('cpu-model').textContent = 'Model: ' + model;
+        }
+    </script>
+
+</body>
+
+</html>

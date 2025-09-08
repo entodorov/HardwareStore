@@ -1,0 +1,86 @@
+﻿@model BusinessLayer.Transaction
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+
+<link rel="stylesheet" href="~/css/CPUs/Create.css" />
+
+
+<h1>Create</h1>
+
+<h4>Transaction</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            
+
+            <div class="form-group">
+                
+
+                @for (int i = 0; i < ViewBag.Orders.Count; i++)
+                {
+                    var order = ViewBag.Orders[i];
+                    var product = order.Product;
+                    <div class="form-check">
+                        
+                        <label class="form-check-label" for="order_@order.Id">
+                            @order.Quantity x @product.Brand - @product.Model - @order.Price лв.
+                        </label>
+                    </div>
+
+                }
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Address" class="control-label">Адрес</label>
+                <input asp-for="Address" class="form-control" />
+                <span asp-validation-for="Address" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="BankCard" class="control-label">Банкова карта </label>
+                <input asp-for="BankCard" class="form-control" />
+                <span asp-validation-for="BankCard" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Price" class="control-label">Цена</label>
+                <input asp-for="Price" class="form-control" id="productTotalPriceDisplay" readonly />
+                <span asp-validation-for="Price" class="text-danger"></span>
+            </div>
+
+            
+
+            <div class="form-group">
+                <input type="submit" value="Плати" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
+<script>
+
+    document.addEventListener('DOMContentLoaded', function () {
+    fetch('/Transactions/GetPriceOfCart')
+        .then(response => response.json())
+        .then(data => {
+            document.getElementById('productTotalPriceDisplay').value = Number(data.total);
+        })
+        .catch(error => console.error('Error fetching the cart price:', error));
+    });
+
+
+
+
+
+    
+</script>

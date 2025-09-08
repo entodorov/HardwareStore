@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart</title>
+</head>
+
+<style>
+    body {
+        background-color: #a3a3a3;
+    }
+
+    .cart-view {
+        display: flex;
+        padding: 20px 0;
+    }
+
+    .shopping-cart-overview {
+        /* width: 55%; */
+        flex-grow: 3;
+        /* flex-shrink: 10%; */
+        margin: 0 10px;
+    }
+
+    .shopping-cart-summary {
+        flex-grow: 1;
+        /* flex-shrink: 80%; */
+
+    }
+
+    @media only screen and (max-width: 1050px) {
+        .cart-view {
+            flex-direction: column;
+        }
+
+    }
+
+
+    /* First div */
+    .shopping-cart-header {
+        background-color: white;
+        padding: 10px;
+        border-bottom: 1px solid #ddd;
+        border-radius: 4px;
+
+        /* width: 55%; */
+    }
+
+    .cart-title {
+        font-weight: bold;
+        /* Makes the text bolder */
+
+    }
+
+    .cart-actions {
+        display: flex;
+        align-items: start;
+        margin-top: 20px;
+    }
+
+    .cart-title h1 {
+        color: #333;
+        font-size: 24px;
+        margin: 0;
+        /* Adjusts margin to control spacing */
+        font-family: 'Arial', sans-serif;
+        /* Replace with the font-family you prefer */
+    }
+
+    .select-all-button,
+    .delete-selected-button {
+        background-color: transparent;
+        border: 1px solid #007bff;
+        /* Adds border to make buttons more prominent */
+        padding: 8px;
+        margin-left: 10px;
+        cursor: pointer;
+        font-size: 16px;
+        color: #007bff;
+        font-family: 'Arial', sans-serif;
+        /* Replace with the font-family you prefer */
+    }
+
+    .select-all-button:hover,
+    .delete-selected-button:hover {
+        background-color: #e7f3ff;
+        /* Adds a hover effect */
+    }
+
+
+    .cart-item {
+        display: flex;
+        align-items: center;
+        padding: 10px;
+        background: #fff;
+        border-bottom: 2px solid #eee;
+        font-family: 'Arial', sans-serif;
+        /* width: 55%; */
+    }
+
+    .item-select input[type="checkbox"] {
+        width: 20px;
+        height: 20px;
+        cursor: pointer;
+        margin-right: 16px;
+    }
+
+    .item-image img {
+        width: 80px;
+        height: auto;
+        margin-right: 16px;
+        border: 1px solid #ddd;
+        padding: 4px;
+        background: #f7f7f7;
+        border-radius: 4px;
+    }
+
+    .item-details {
+        flex-grow: 1;
+    }
+
+    .item-title {
+        font-size: 18px;
+        color: #333;
+        font-weight: 600;
+        margin: 0 0 8px 0;
+    }
+
+    .item-variant {
+        color: #555;
+        font-size: 14px;
+        margin-bottom: 8px;
+    }
+
+    .price-and-quantity {
+        display: flex;
+        align-items: center;
+        margin-bottom: 8px;
+    }
+
+    .item-price {
+        font-size: 20px;
+        color: #f00;
+        /* A bold red for the price to make it stand out */
+        margin-right: 16px;
+        font-weight: bold;
+    }
+
+    .quantity-selector button {
+        border: none;
+        background-color: #ddd;
+        padding: 6px 12px;
+        cursor: pointer;
+        margin: 0 4px;
+        border-radius: 4px;
+        transition: background-color 0.2s;
+    }
+
+    .quantity-selector button:hover {
+        background-color: #ccc;
+    }
+
+    .quantity-input {
+        width: 50px;
+        text-align: center;
+        border: 1px solid #ddd;
+        padding: 6px;
+        border-radius: 4px;
+    }
+
+    .store-link {
+        color: #007bff;
+        text-decoration: none;
+        font-size: 14px;
+        transition: color 0.2s;
+    }
+
+    .store-link:hover {
+        color: #0056b3;
+        text-decoration: underline;
+    }
+
+    .quantity-input::-webkit-outer-spin-button,
+    .quantity-input::-webkit-inner-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+    }
+
+    .price-and-quantity .right {
+        flex-grow: 1;
+        display: flex;
+        justify-content: flex-end;
+
+    }
+
+    .item-total-price {
+        font-size: 20px;
+        color: #f00;
+        /* A bold red for the price to make it stand out */
+        margin-left: 10%;
+        margin-right: 16px;
+        font-weight: bold;
+    }
+
+    .delete-item {
+        height: 20px;
+        margin-right: 5px;
+    }
+
+
+    .delete-item img {
+        height: 100%;
+    }
+
+
+
+
+
+
+    .summary-box {
+        background-color: #fff;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        padding: 20px;
+        max-width: 400px;
+        min-width: 200px;
+        margin: 0 30px;
+        font-family: 'Arial', sans-serif;
+
+    }
+
+
+
+    .summary-box h2 {
+        color: #333;
+        margin-bottom: 20px;
+        margin-top: 10px;
+
+    }
+
+    .summary-item {
+        display: flex;
+        justify-content: space-between;
+        /* margin-bottom: 8px; */
+        margin: 12px 0;
+    }
+
+    .summary-total {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 16px;
+        font-size: 18px;
+        font-weight: bold;
+    }
+
+    .vat-info {
+        font-size: 12px;
+        color: #666;
+        margin-bottom: 16px;
+    }
+
+    .checkout-button {
+        background-color: #f00;
+        color: white;
+        padding: 12px 24px;
+        border: none;
+        border-radius: 4px;
+        width: 100%;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    .checkout-button:hover {
+        background-color: #c00;
+    }
+
+
+
+
+
+
+    .payment-methods {
+        text-align: center;
+        /* margin: 20px 0; */
+        background-color: #fff;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        padding: 10px 20px;
+        max-width: 400px;
+        min-width: 200px;
+        margin: 20px 30px;
+        font-family: 'Arial', sans-serif;
+    }
+
+    @media only screen and (max-width: 1600px) {
+        .summary-box {
+            margin: 0 10px;
+        }
+
+        .payment-methods {
+            margin: 20px 10px;
+        }
+
+    }
+
+    .payment-methods h3 {
+        margin-top: 10px;
+        margin-bottom: 16px;
+    }
+
+    .payment-icons {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        /* This adds space between the icons */
+    }
+
+    .payment-icon {
+        height: 50px;
+        /* Set a fixed height to make images larger */
+        width: auto;
+        /* This will keep the aspect ratio intact */
+        /* Add box-shadow or other styles if you want to style the images further */
+    }
+</style>
+
+<body>
+    <div class="cart-view">
+        <div class="shopping-cart-overview">
+            <div class="shopping-cart-header">
+                <div class="cart-title">
+                    <h1>Shopping Cart (1)</h1>
+                </div>
+                <div class="cart-actions">
+                    <button class="select-all-button">Select all items</button>
+                    <button class="delete-selected-button">Delete selected items</button>
+                </div>
+            </div>
+
+            <div class="shopping-items-container">
+                <div class="cart-item">
+                    <div class="item-select">
+                        <input type="checkbox" id="item1" name="item1" checked>
+                    </div>
+                    <div class="item-image">
+                        <img src="amd-cpu-desktop-ryzen-5-6c-12t-5600x-3-7-4-6ghz-ma-294174.jpg"
+                            alt="Smokey Blue Silicone Case">
+                    </div>
+                    <div class="item-details">
+                        <h3 class="item-title">Luxury Liquid Silicone Shockproof Case for iPhone</h3>
+                        <span class="item-variant">Processor</span>
+                        <div class="price-and-quantity">
+                            <span class="item-price">€0.47</span>
+                            <div class="quantity-selector">
+                                <button class="decrease">-</button>
+                                <input type="number" value="1" min="1" class="quantity-input">
+                                <button class="increase">+</button>
+                            </div>
+                            <div class="right">
+                                <span class="item-total-price"> Total: €0.47</span>
+
+                                <div class="delete-item">
+                                    <img src="img/Delete.png" alt="delete">
+                                </div>
+                            </div>
+                        </div>
+                        <a href="#" class="store-link">See in Store</a>
+                    </div>
+                </div>
+                <!-- MORE ITEMS -->
+
+                <div class="cart-item">
+                    <div class="item-select">
+                        <input type="checkbox" id="item1" name="item1" checked>
+                    </div>
+                    <div class="item-image">
+                        <img src="amd-cpu-desktop-ryzen-5-6c-12t-5600x-3-7-4-6ghz-ma-294174.jpg"
+                            alt="Smokey Blue Silicone Case">
+                    </div>
+                    <div class="item-details">
+                        <h3 class="item-title">Luxury Liquid Silicone Shockproof Case for iPhone</h3>
+                        <span class="item-variant">Processor</span>
+                        <div class="price-and-quantity">
+                            <span class="item-price">€0.47</span>
+                            <div class="quantity-selector">
+                                <button class="decrease">-</button>
+                                <input type="number" value="1" min="1" class="quantity-input">
+                                <button class="increase">+</button>
+                            </div>
+                            <div class="right">
+                                <span class="item-total-price"> Total: €0.47</span>
+
+                                <div class="delete-item">
+                                    <img src="img/Delete.png" alt="delete">
+                                </div>
+                            </div>
+                        </div>
+                        <a href="#" class="store-link">See in Store</a>
+                    </div>
+                </div>
+
+
+                <div class="cart-item">
+                    <div class="item-select">
+                        <input type="checkbox" id="item1" name="item1" checked>
+                    </div>
+                    <div class="item-image">
+                        <img src="amd-cpu-desktop-ryzen-5-6c-12t-5600x-3-7-4-6ghz-ma-294174.jpg"
+                            alt="Smokey Blue Silicone Case">
+                    </div>
+                    <div class="item-details">
+                        <h3 class="item-title">Luxury Liquid Silicone Shockproof Case for iPhone</h3>
+                        <span class="item-variant">Processor</span>
+                        <div class="price-and-quantity">
+                            <span class="item-price">€0.47</span>
+                            <div class="quantity-selector">
+                                <button class="decrease">-</button>
+                                <input type="number" value="1" min="1" class="quantity-input">
+                                <button class="increase">+</button>
+                            </div>
+                            <div class="right">
+                                <span class="item-total-price"> Total: €0.47</span>
+
+                                <div class="delete-item">
+                                    <img src="img/Delete.png" alt="delete">
+                                </div>
+                            </div>
+                        </div>
+                        <a href="#" class="store-link">See in Store</a>
+                    </div>
+                </div>
+
+
+
+                
+            </div>
+        </div>
+
+        <!-- TEST -->
+        <div class="shopping-cart-summary">
+
+
+            <div class="summary-box">
+                <h2>Summary</h2>
+                <div class="summary-item">
+                    <span>Subtotal</span>
+                    <span>€0.47</span>
+                </div>
+                <div class="summary-item">
+                    <span>Shipping fee</span>
+                    <span>€1.99</span>
+                </div>
+                <div class="summary-item">
+                    <span>Saved</span>
+                    <span>-€1.99</span>
+                </div>
+                <div class="summary-total">
+                    <span>Total</span>
+                    <strong>€0.47</strong>
+                </div>
+                <div class="vat-info">
+                    Inclusive of VAT
+                </div>
+                <button class="checkout-button">Checkout (1)</button>
+            </div>
+
+
+            <div class="payment-methods">
+                <h3>Pay with</h3>
+                <div class="payment-icons">
+                    <img src="img/Visa.png" alt="Visa" class="payment-icon">
+                    <img src="img/MasterCard.png" alt="MasterCard" class="payment-icon">
+
+                </div>
+            </div>
+
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file is used by the publish/package process of your Web project. You can customize the behavior of this process
+by editing this MSBuild file. In order to learn more about this please visit https://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project>
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <EncryptedPassword>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAANeefMuGkR0m9sqZzM7R1AAAAAAACAAAAAAAQZgAAAAEAACAAAADej/nb4dwrh/DK7PiS3/SrmJy1gRrTRZRHRTU/CS1isgAAAAAOgAAAAAIAACAAAAClWBvcjwUUOGKegeCykdoAH1WhAZByELB8azXK4VU+7CAAAABnorYzZJvgXYCy3vqOdS2p98uPEfOG0Z1sMdXiyhmnJkAAAADQXdfc1Y1Q8cbIaSq7b55Os73Z2zGcUfxemVAFl4JVqyKTOtsN2uarlEJ1IPWqqk2gBrorp4qg/h3rTZiRedmc</EncryptedPassword>
+    <History>True|2024-05-26T14:08:32.0481216Z;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+  <ItemGroup>
+    <DestinationConnectionStrings Include="DbContextConnection">
+      <Value>Data Source=SQL6032.site4now.net%3bInitial Catalog=db_aa9320_hardwarestore%3bUser Id=db_aa9320_hardwarestore_admin%3bPassword=123456789DB</Value>
+    </DestinationConnectionStrings>
+  </ItemGroup>
+</Project>

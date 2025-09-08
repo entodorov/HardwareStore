@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fancy Hardware Store Navbar</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f4f4f4;
+        }
+        .navbar {
+            background: linear-gradient(to right, #00416a, #e4e5e6);
+            color: white;
+            padding: 20px 0; /* Increased navbar height */
+            font-size: 18px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .navbar .logo {
+            font-size: 24px;
+            color: #ffffff;
+            text-decoration: none;
+            padding-left: 20px; /* Logo padding */
+        }
+        /* .navbar .menu-items a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 15px;
+            font-size: 16px;
+            display: inline-block;
+        } */
+        .navbar .menu-items a:hover {
+            background-color: #017cff;
+            border-radius: 4px;
+        }
+        .navbar .right-items-a {
+            color: rgb(0, 0, 0);
+            text-decoration: none;
+            padding: 8px 15px;
+            font-size: 16px;
+            display: inline-block;
+        }
+        .navbar .right-items-a:hover {
+            background-color: #017cff;
+            border-radius: 4px;
+        }
+        .decorative-bar {
+            height: 4px;
+            background-image: linear-gradient(to right, red, orange, yellow, green, blue, indigo, violet);
+        }
+        .search-container {
+            display: flex;
+            justify-content: center;
+            padding: 20px 0; /* Spacing around the search bar */
+        }
+        .search-box {
+            display: flex;
+            width: 50%; /* Width of the search bar container */
+            max-width: 600px; /* Maximum width */
+        }
+        .search-input {
+            width: 100%;
+            padding: 10px;
+            font-size: 16px;
+            border: 2px solid #ddd;
+            border-right: none; /* Remove the right border */
+            border-radius: 4px 0 0 4px; /* Round the left corners */
+        }
+        .search-button {
+            padding: 10px 20px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 0 4px 4px 0; /* Round the right corners */
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+        }
+        .search-button:hover {
+            background-color: #0056b3;
+        }
+
+        .navbar-btn {
+            color: white;
+            text-decoration: none;
+            padding: 8px 15px;
+            font-size: 16px;
+            display: inline-block;
+        }
+
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+
+        
+
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #f9f9f9;
+            min-width: 200px; /* Increased width for larger dropdown */
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+            z-index: 1;
+        }
+        .dropdown-content a {
+            color: black;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            font-size: 16px; /* Larger font size */
+            
+        }
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+        .menu-items a:hover, .dropdown-content a:hover {
+            background-color: #017cff;
+            color: white;
+        }
+
+
+
+        .dropdown-content-right {
+            display: none;
+            position: absolute;
+            background-color: #f9f9f9;
+            width: 130px; /* Increased width for larger dropdown */
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+            z-index: 1;
+        }
+
+        .dropdown-content-right a {
+            color: black;
+            padding: 8px 0;
+            text-decoration: none;
+            display: block;
+            font-size: 16px; /* Larger font size */
+            width: 100%;
+            text-align: center;
+            
+        }
+        .dropdown:hover .dropdown-content-right {
+            display: block;
+        }
+        .menu-items a:hover, .dropdown-content-right a:hover {
+            background-color: #017cff;
+            color: white;
+        }
+
+
+
+
+        .img-wall {
+            display:flex;
+            flex-direction: row;
+        }
+        .img-wall img{
+            display: block;
+            margin: auto;
+        }
+
+        .front-page-img {
+            height: 300px;
+            width: auto;
+        }
+
+        
+
+
+        .header-p {
+            font-size: 25px;
+            background-color: white;
+            padding-bottom: 10px;
+            margin: 0;
+            padding-top: 10px;
+            margin-top: 20px;
+        
+        }
+
+        .list_categories {
+            display: flex;
+            flex-direction: row;
+            background-color: white;
+        }
+
+        .category {
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .category img{
+            height: 100px;
+            width: 100px;
+        }
+
+
+
+
+
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 20px;
+            padding: 20px 0;
+        }
+        .product {
+            background: #fff;
+            border: 1px solid #ddd;
+            padding: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            /* max-width: 200px; */
+        }
+        .product img {
+            width: 100%;
+            height: auto;
+        }
+        .product-title {
+            color: #333;
+            font-size: 1.1em;
+            margin-bottom: 5px;
+        }
+        .price {
+            color: #e44d26;
+            font-size: 1.3em;
+            font-weight: bold;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            margin-top: 10px;
+            background: #e44d26;
+            color: white;
+            text-decoration: none;
+            text-align: center;
+        }
+        .btn:hover {
+            opacity: 0.9;
+        }
+
+
+
+
+        @media only screen and (max-width: 1400px) {
+            .img-wall img{
+            display: block;
+            margin: auto;
+        }
+        .front-page-img {
+            height: 140px;
+            width: auto;
+        }
+        
+        .category img{
+            height: 80px;
+            width: 80px;
+        }
+        }
+
+        @media only screen and (max-width: 650px) {
+            .img-wall {
+            
+            flex-direction: column;
+        }
+        }
+
+
+        footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.footer-content p {
+    margin: 5px 0;
+}
+
+.social-media-icons a {
+    color: white;
+    text-decoration: none;
+    padding: 0 10px;
+}
+
+.social-media-icons a:hover {
+    text-decoration: underline;
+}
+
+    </style>
+</head>
+<body>
+
+<div class="navbar">
+    <a href="#home" class="logo">desktop.bg</a>
+    <div class="menu-items">
+        <!-- <a href="#products">Продукти</a> -->
+
+
+
+
+         <!-- Components Dropdown -->
+         <div class="dropdown">
+            <a href="javascript:void(0)" class="navbar-btn">Components</a>
+            <div class="dropdown-content">
+                <a href="#cpu">CPU</a>
+                <a href="#gpu">GPU</a>
+                <a href="#motherboard">Motherboard</a>
+                <a href="#storage">Storage</a>
+                <a href="#psu">PSU</a>
+            </div>
+        </div>
+        <!-- Accessories Dropdown -->
+        <div class="dropdown">
+            <a href="javascript:void(0)" class="navbar-btn">Accessories</a>
+            <div class="dropdown-content">
+                <a href="#mousepads">Mouse Pads</a>
+                <a href="#mice">Mice</a>
+                <a href="#keyboards">Keyboards</a>
+                <a href="#headphones">Headphones</a>
+            </div>
+        </div>
+
+
+
+        <a href="#promotions" class="navbar-btn">Контакти</a>
+
+        <a href="#About" class="navbar-btn">За нас</a>
+    </div>
+    <div class="right-items">
+        <a class="right-items-a" href="#phone-number">02 490 1112</a>
+        <!-- <a href="#profile">Моят профил</a> -->
+
+
+        <div class="dropdown">
+            <a href="javascript:void(0)" class="right-items-a" >Моят профил</a>
+            <div class="dropdown-content-right">
+                <a href="#Login">Регистриране</a>
+                <a href="#Register">Влизане</a>
+                
+            </div>
+        </div>
+
+
+    </div>
+</div>
+
+<div class="decorative-bar"></div>
+
+<!-- Search Bar -->
+<div class="search-container">
+    <div class="search-box">
+        <input type="text" class="search-input" placeholder="Search for products...">
+        <button class="search-button">Search</button>
+    </div>
+</div>
+
+
+
+
+
+
+<div class="content">
+    <div class="img-wall">
+    <!-- <img src="/DesignBeta/img/hardware-pile.webp" class="front-page-img"> -->
+    <img src="img/AMD_Logo.png"class="front-page-img">
+    <img src="img/Intel_Logo.png"class="front-page-img">
+    <img src="img/Nvidia_Logo.png" class="front-page-img">
+</div>
+    <p class="header-p">Categories</p>
+    <div class="list_categories">
+        <div class="category">
+            <img src="amd-cpu-desktop-ryzen-5-6c-12t-5600x-3-7-4-6ghz-ma-294174.jpg" >
+            <p>CPUs</p>
+        </div>
+        <div class="category">
+            <img src="amd-cpu-desktop-ryzen-5-6c-12t-5600x-3-7-4-6ghz-ma-294174.jpg" >
+            <p>GPUs</p>
+        </div>
+        <div class="category">
+            <img src="amd-cpu-desktop-ryzen-5-6c-12t-5600x-3-7-4-6ghz-ma-294174.jpg" >
+            <p>Motherboards</p>
+        </div>
+        <div class="category">
+            <img src="amd-cpu-desktop-ryzen-5-6c-12t-5600x-3-7-4-6ghz-ma-294174.jpg" >
+            <p>PSUs</p>
+        </div>
+    </div>
+    <div class="product-grid">
+        <div class="product">
+            <img src="amd-cpu-desktop-ryzen-5-6c-12t-5600x-3-7-4-6ghz-ma-294174.jpg" alt="CPU Image">
+            <h3 class="product-title">Processor AMD Ryzen 5 5600X (3.7GHz)</h3>
+            <div class="price">34900</div>
+            
+            <a href="product-link-url" class="btn">View More</a>
+        </div>
+        <div class="product">
+            <img src="amd-cpu-desktop-ryzen-5-6c-12t-5600x-3-7-4-6ghz-ma-294174.jpg" alt="CPU Image">
+            <h3 class="product-title">Processor AMD Ryzen 5 5600X (3.7GHz)</h3>
+            <div class="price">34900</div>
+            
+            <a href="product-link-url" class="btn">View More</a>
+        </div>
+        <div class="product">
+            <img src="amd-cpu-desktop-ryzen-5-6c-12t-5600x-3-7-4-6ghz-ma-294174.jpg" alt="CPU Image">
+            <h3 class="product-title">Processor AMD Ryzen 5 5600X (3.7GHz)</h3>
+            <div class="price">34900</div>
+            
+            <a href="product-link-url" class="btn">View More</a>
+        </div>
+        <div class="product">
+            <img src="amd-cpu-desktop-ryzen-5-6c-12t-5600x-3-7-4-6ghz-ma-294174.jpg" alt="CPU Image">
+            <h3 class="product-title">Processor AMD Ryzen 5 5600X (3.7GHz)</h3>
+            <div class="price">34900</div>
+            
+            <a href="product-link-url" class="btn">View More</a>
+        </div>
+        <div class="product">
+            <img src="amd-cpu-desktop-ryzen-5-6c-12t-5600x-3-7-4-6ghz-ma-294174.jpg" alt="CPU Image">
+            <h3 class="product-title">Processor AMD Ryzen 5 5600X (3.7GHz)</h3>
+            <div class="price">34900</div>
+            
+            <a href="product-link-url" class="btn">View More</a>
+        </div>
+    </div>
+
+
+
+</div>
+
+
+<footer>
+    <div class="footer-content">
+        <p>Contact us: info@example.com</p>
+        <p>Phone: 123-456-7890</p>
+        <p>&copy; 2024 Fancy Hardware Store</p>
+        <p>Follow us on social media:</p>
+        <div class="social-media-icons">
+            <a href="#">Facebook</a> |
+            <a href="#">Twitter</a> |
+            <a href="#">Instagram</a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

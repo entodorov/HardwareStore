@@ -1,0 +1,38 @@
+﻿@using BusinessLayer.Products
+@model IEnumerable<BusinessLayer.Products.RAM>
+
+@{
+    ViewData["Title"] = "AdminPanel";
+}
+
+
+
+<link rel="stylesheet" href="~/css/CPUs/index.css" />
+
+
+
+
+    <a asp-area="" asp-controller="RAMs" asp-action="Create" class="btn">Създай</a>
+
+
+<div class="container">
+    <div class="product-grid">
+        @foreach (RAM item in Model)
+        {
+            <div class="product">
+                <img src="data:image;base64,@System.Convert.ToBase64String(item.Icon_img)" alt="RAM Image">
+                <h3 class="product-title">@item.Brand @item.Model</h3>
+                <div class="price">@item.Price лв.</div>
+                <div class="product-details">
+                    <span>Type: @item.RAMType.ToString()</span>
+                    <span>Size: @item.Size GB</span>
+                    <span>Speed: @item.Speed MHz</span>
+                </div>
+                <a asp-action="Edit" asp-route-id="@item.Id" class="btn">Редактирай</a>
+            </div>
+        }
+    </div>
+</div>
+
+
+

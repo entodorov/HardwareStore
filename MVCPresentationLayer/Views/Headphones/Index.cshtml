@@ -1,0 +1,97 @@
+﻿@model IEnumerable<BusinessLayer.Products.Headphones>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<link rel="stylesheet" href="~/css/CPUs/index.css" />
+@if(ViewBag.IsSearch == null)
+{ 
+<link rel="stylesheet" href="/css/filters.css" />
+
+
+<div class="filter-box">
+    <form asp-action="Filter" method="GET">
+        <h3>Филтри</h3>
+
+        
+        <label for="headphones-type">Headphones Type:</label>
+        <select id="headphones-type" name="headphonesType">
+            <option value="All" selected>Всички</option>
+
+            @if (ViewBag.HeadphonesType == "")
+            {
+                <option value="Over-Ear">Over-Ear</option>
+                <option value="In-Ear">In-Ear</option>
+                <option value="On-Ear">On-Ear</option>
+            }
+            else
+            {
+                if (ViewBag.HeadphonesType == "Over-Ear")
+                {
+                    <option value="Over-Ear" selected>Over-Ear</option>
+                }
+                else
+                {
+                    <option value="Over-Ear">Over-Ear</option>
+                }
+                if (ViewBag.HeadphonesType == "In-Ear")
+                {
+                    <option value="In-Ear" selected>In-Ear</option>
+                }
+                else
+                {
+                    <option value="In-Ear">In-Ear</option>
+                }
+                if (ViewBag.HeadphonesType == "On-Ear")
+                {
+                    <option value="On-Ear" selected>On-Ear</option>
+                }
+                else
+                {
+                    <option value="On-Ear">On-Ear</option>
+                }
+            }
+        </select>
+
+        
+        <label for="min-cable-length">Min Cable Length (meters):</label>
+        <input type="number" id="min-cable-length" value="@ViewBag.MinCableLength" name="minCableLength" min="0" max="10">
+
+        <label for="max-cable-length">Max Cable Length (meters):</label>
+        <input type="number" id="max-cable-length" value="@ViewBag.MaxCableLength" name="maxCableLength" min="0" max="10">
+
+        <label for="min-db">Min Decibel Level (dB):</label>
+        <input type="number" id="min-db" value="@ViewBag.MinDB" name="minDB" min="1" max="150">
+
+        
+        <label for="max-db">Max Decibel Level (dB):</label>
+        <input type="number" id="max-db" value="@ViewBag.MaxDB" name="maxDB" min="1" max="150">
+
+        <button type="submit">Приложи филтрите</button>
+    </form>
+</div>
+}
+
+
+
+<div class="container">
+    <div class="product-grid">
+        @foreach (var item in Model)
+        {
+            <div class="product">
+                <img src="data:image;base64,@System.Convert.ToBase64String(item.Icon_img)" alt="Headphones Image">
+                <h3 class="product-title">@item.Brand @item.Model</h3>
+                <div class="price">@item.Price лв.</div>
+                <div class="product-details">
+                    <span>Type: @item.HeadphonesType</span>
+                    <span>Cable Length: @item.CableLength m</span>
+                    <span>Max Volume: @item.MaxDB dB</span>
+                </div>
+                <a asp-action="Details" asp-route-id="@item.Id" class="btn">Отвори</a>
+            </div>
+        }
+    </div>
+</div>
+
+

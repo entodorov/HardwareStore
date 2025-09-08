@@ -1,0 +1,93 @@
+﻿@using BusinessLayer.Products
+@model IEnumerable<BusinessLayer.Products.RAM>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+
+
+<link rel="stylesheet" href="~/css/CPUs/index.css" />
+
+
+@if (ViewBag.IsSearch == null)
+{
+<link rel="stylesheet" href="/css/filters.css" />
+
+
+
+<div class="filter-box">
+    <form asp-action="Filter" method="GET">
+        <h3>Филтри</h3>
+
+        <label for="min-size">Min RAM Size (GB):</label>
+        <input type="number" id="min-size" value="@ViewBag.MinSize" name="minSize" min="1" max="128">
+
+        <label for="max-size">Max RAM Size (GB):</label>
+        <input type="number" id="max-size" value="@ViewBag.MaxSize" name="maxSize" min="1" max="128">
+
+        <label for="min-speed">Min RAM Speed (MHz):</label>
+        <input type="number" id="min-speed" value="@ViewBag.MinSpeed" name="minSpeed" min="1000" max="5000">
+
+
+        <label for="ram-type">RAM Type:</label>
+        <select id="ram-type" name="ramType">
+            <option value="All" selected>Всички</option>
+            @if (ViewBag.RAMType == null)
+            {
+                foreach (var type in ViewBag.RAMTypes as SelectList)
+                {
+                    <option value="@type.Value">@type.Text</option>
+                }
+            }
+            else
+            {
+                foreach (var type in ViewBag.RAMTypes as SelectList)
+                {
+                    if (type.Value == ViewBag.RAMType)
+                    {
+                        <option value="@type.Value" selected>@type.Text</option>
+                    }
+                    else
+                    {
+                        <option value="@type.Value">@type.Text</option>
+                    }
+                }
+            }
+        </select>
+
+        <button type="submit">Приложи филтрите</button>
+    </form>
+</div>
+
+}
+
+
+<div class="container">
+    <div class="product-grid">
+        @foreach (RAM item in Model)
+        {
+            <div class="product">
+                <img src="data:image;base64,@System.Convert.ToBase64String(item.Icon_img)" alt="RAM Image">
+                <h3 class="product-title">@item.Brand @item.Model</h3>
+                <div class="price">@item.Price лв.</div>
+                <div class="product-details">
+                    <span>Type: @item.RAMType.ToString()</span>
+                    <span>Size: @item.Size GB</span>
+                    <span>Speed: @item.Speed MHz</span>
+                </div>
+                <a asp-action="Details" asp-route-id="@item.Id" class="btn">Отвори</a>
+            </div>
+        }
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+

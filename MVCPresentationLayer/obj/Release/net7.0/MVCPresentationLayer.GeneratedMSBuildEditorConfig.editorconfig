@@ -1,0 +1,387 @@
+is_global = true
+build_property.TargetFramework = net7.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = MVCPresentationLayer
+build_property.RootNamespace = MVCPresentationLayer
+build_property.ProjectDir = D:\Projects\Github Repositories\HardwareStore\MVCPresentationLayer\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 7.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = D:\Projects\Github Repositories\HardwareStore\MVCPresentationLayer
+build_property._RazorSourceGeneratorDebug = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Areas/Identity/Pages/Account/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxMb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Areas/Identity/Pages/Account/Logout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxMb2dvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Areas/Identity/Pages/Account/Register.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxSZWdpc3Rlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Areas/Identity/Pages/Account/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxfVmlld0ltcG9ydHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Areas/Identity/Pages/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcX1ZhbGlkYXRpb25TY3JpcHRzUGFydGlhbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Areas/Identity/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Areas/Identity/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Carts/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FydHNcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Carts/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FydHNcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Carts/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FydHNcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Carts/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FydHNcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Carts/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FydHNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Cases/AdminPanel.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FzZXNcQWRtaW5QYW5lbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Cases/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FzZXNcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Cases/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FzZXNcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Cases/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FzZXNcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Cases/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FzZXNcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Cases/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FzZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/CPUs/AdminPanel.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ1BVc1xBZG1pblBhbmVsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/CPUs/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ1BVc1xDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/CPUs/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ1BVc1xEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/CPUs/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ1BVc1xEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/CPUs/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ1BVc1xFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/CPUs/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ1BVc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/GPUs/AdminPanel.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR1BVc1xBZG1pblBhbmVsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/GPUs/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR1BVc1xDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/GPUs/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR1BVc1xEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/GPUs/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR1BVc1xEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/GPUs/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR1BVc1xFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/GPUs/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR1BVc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Headphones/AdminPanel.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSGVhZHBob25lc1xBZG1pblBhbmVsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Headphones/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSGVhZHBob25lc1xDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Headphones/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSGVhZHBob25lc1xEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Headphones/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSGVhZHBob25lc1xEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Headphones/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSGVhZHBob25lc1xFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Headphones/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSGVhZHBob25lc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Home/AboutUs.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxBYm91dFVzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Keyboards/AdminPanel.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcS2V5Ym9hcmRzXEFkbWluUGFuZWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Keyboards/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcS2V5Ym9hcmRzXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Keyboards/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcS2V5Ym9hcmRzXERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Keyboards/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcS2V5Ym9hcmRzXERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Keyboards/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcS2V5Ym9hcmRzXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Keyboards/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcS2V5Ym9hcmRzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Motherboards/AdminPanel.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTW90aGVyYm9hcmRzXEFkbWluUGFuZWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Motherboards/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTW90aGVyYm9hcmRzXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Motherboards/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTW90aGVyYm9hcmRzXERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Motherboards/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTW90aGVyYm9hcmRzXERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Motherboards/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTW90aGVyYm9hcmRzXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Motherboards/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTW90aGVyYm9hcmRzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Mouses/AdminPanel.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTW91c2VzXEFkbWluUGFuZWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Mouses/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTW91c2VzXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Mouses/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTW91c2VzXERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Mouses/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTW91c2VzXERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Mouses/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTW91c2VzXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Mouses/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTW91c2VzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Orders/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJzXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Orders/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJzXERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Orders/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJzXERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Orders/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJzXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Orders/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/PowerSupplys/AdminPanel.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUG93ZXJTdXBwbHlzXEFkbWluUGFuZWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/PowerSupplys/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUG93ZXJTdXBwbHlzXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/PowerSupplys/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUG93ZXJTdXBwbHlzXERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/PowerSupplys/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUG93ZXJTdXBwbHlzXERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/PowerSupplys/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUG93ZXJTdXBwbHlzXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/PowerSupplys/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUG93ZXJTdXBwbHlzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/RAMs/AdminPanel.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUkFNc1xBZG1pblBhbmVsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/RAMs/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUkFNc1xDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/RAMs/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUkFNc1xEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/RAMs/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUkFNc1xEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/RAMs/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUkFNc1xFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/RAMs/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUkFNc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Shared/_LoginPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9Mb2dpblBhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Storages/AdminPanel.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3RvcmFnZXNcQWRtaW5QYW5lbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Storages/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3RvcmFnZXNcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Storages/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3RvcmFnZXNcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Storages/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3RvcmFnZXNcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Storages/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3RvcmFnZXNcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Storages/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3RvcmFnZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Transactions/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJhbnNhY3Rpb25zXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Transactions/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJhbnNhY3Rpb25zXERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Transactions/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJhbnNhY3Rpb25zXERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Transactions/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJhbnNhY3Rpb25zXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Transactions/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJhbnNhY3Rpb25zXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Transactions/SuccessfulTransaction.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJhbnNhY3Rpb25zXFN1Y2Nlc3NmdWxUcmFuc2FjdGlvbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Projects/Github Repositories/HardwareStore/MVCPresentationLayer/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-k9wzc9bjwp

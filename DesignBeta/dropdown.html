@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CPU Image Gallery</title>
+    <style>
+
+/* General styles for the dropdown */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* Style the dropdown button */
+.dropbtn {
+  background-color: #007bff; /* Bootstrap primary blue */
+  color: white;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  border-radius: 0.25rem; /* Bootstrap radius */
+  transition: background-color 0.3s; /* Smooth transition for hover effect */
+}
+
+/* Dropdown button on hover & focus */
+.dropbtn:hover, .dropbtn:focus {
+  background-color: #0056b3; /* A darker blue on hover/focus */
+}
+
+/* Container for dropdown content, hidden by default */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #ffffff; /* White background for the dropdown */
+  min-width: 200px; /* Wider dropdown */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Subtle shadow for depth */
+  border-radius: 0.25rem; /* Consistent border radius */
+  z-index: 1;
+  overflow: hidden; /* Ensures no overflow of children beyond border radius */
+}
+
+/* Links inside the dropdown */
+.dropdown-content a {
+  color: #333333; /* Dark gray color for text */
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  transition: background-color 0.2s; /* Smooth transition for hover */
+  border-bottom: 1px solid #e7e7e7; /* Light gray border for separating items */
+  margin: 0 5px; /* Margins to create space from the edges */
+}
+
+/* Last link should not have a border at the bottom */
+.dropdown-content a:last-child {
+  border-bottom: none;
+}
+
+/* Change color of dropdown links on hover */
+.dropdown-content a:hover {
+  background-color: #f8f9fa; /* Very light gray background on hover */
+}
+
+/* Show the dropdown menu on hover */
+.dropdown:hover .dropdown-content {
+  display: block;
+  animation: slideIn 0.3s; /* Adding animation for dropdown */
+}
+
+/* Keyframes for slide-in animation */
+@keyframes slideIn {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+
+
+        </style>
+</head>
+        <body>
+<div class="dropdown">
+    <button class="dropbtn">Menu</button>
+    <div class="dropdown-content">
+      <a href="#">Link 1</a>
+      <a href="#">Link 2</a>
+      <a href="#">Link 3</a>
+    </div>
+  </div>
+</body>
+</html>

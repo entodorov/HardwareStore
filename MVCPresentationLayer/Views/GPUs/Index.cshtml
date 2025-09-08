@@ -1,0 +1,97 @@
+﻿@using BusinessLayer.Products
+@model IEnumerable<BusinessLayer.Products.GPU>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+
+
+<link rel="stylesheet" href="~/css/CPUs/index.css" />
+@if(ViewBag.IsSearch == null)
+{ 
+<link rel="stylesheet" href="~/css/filters.css" />
+
+
+
+
+<div class="filter-box">
+    <form asp-action="Filter" method="GET">
+        <h3>Филтри</h3>
+
+        <label for="min-core-clock-speed">Min Core Clock Speed (GHz):</label>
+        <input type="number" id="min-core-clock-speed" value="@ViewBag.MinCoreClockSpeed" name="minCoreClockSpeed" step="0.1" min="1" max="3">
+
+        <label for="max-core-clock-speed">Max Core Clock Speed (GHz):</label>
+        <input type="number" id="max-core-clock-speed" value="@ViewBag.MaxCoreClockSpeed" name="maxCoreClockSpeed" step="0.1" min="1" max="3">
+
+        <label for="min-memory-size">Min Memory Size (GB):</label>
+        <input type="number" id="min-memory-size" value="@ViewBag.MinMemorySize" name="minMemorySize" min="1" max="24">
+
+        <label for="max-memory-size">Max Memory Size (GB):</label>
+        <input type="number" id="max-memory-size" value="@ViewBag.MaxMemorySize" name="maxMemorySize" min="1" max="24">
+
+        <label for="memory-type">Memory Type:</label>
+        <select id="memory-type" name="memoryType" >
+            <option value="All" selected>Всички</option>
+            @if (ViewBag.MemoryType == null)
+            {
+                foreach (var type in ViewBag.MemoryTypes as SelectList)
+                {
+                    <option value="@type.Value">@type.Text</option>
+                }
+            }
+            else
+            {
+                foreach (var type in ViewBag.MemoryTypes as SelectList)
+                {
+                    if (type.Value == ViewBag.MemoryType)
+                    {
+                        <option value="@type.Value" selected>@type.Text</option>
+                    }
+                    else
+                    {
+                        <option value="@type.Value">@type.Text</option>
+
+                    }
+                }
+            }
+        </select>
+
+        <button type="submit">Приложи филтрите</button>
+    </form>
+</div>
+
+}
+
+<div class="container">
+    <div class="product-grid">
+
+        @foreach (GPU item in Model)
+        {
+
+
+            <div class="product">
+                <img src="data:image;base64,@System.Convert.ToBase64String(item.Icon_img)" alt="CPU Image">
+                <h3 class="product-title">@item.Brand @item.Model</h3>
+                <div class="price">@item.Price лв.</div>
+                <div class="product-details">
+                    <span>Core Clock Speed: @item.CoreClockSpeed GHz</span>
+                    <span>Memory Size: @item.MemorySize GB</span>
+                    <span>Memory Type: @item.MemoryType.ToString()</span>
+                    <span>Brand: @item.Brand</span>
+                    <span>Model: @item.Model</span>
+
+
+                </div>
+                <a asp-action="Details" asp-route-id="@item.Id" class="btn">Отвори</a>
+            </div>
+
+        }
+    </div>
+</div>
+
+
+
+
+

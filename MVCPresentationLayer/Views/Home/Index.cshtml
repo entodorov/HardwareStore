@@ -1,0 +1,207 @@
+﻿@using BusinessLayer.Products
+@model IEnumerable<BusinessLayer.Products.GPU>
+
+
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+
+
+
+
+<link rel="stylesheet" href="~/css/index.css" />
+
+<div class="full-page-image">
+    <div class="overlay-text">
+        <h1>Добре дошли в MatrixTech</h1>
+        <p>Всичко което ви трябва за компютрите </p>
+        <a onclick="document.getElementById('target-section').scrollIntoView({ behavior: 'smooth' });" class="shop-now-button">Пазарувай</a>
+    </div>
+</div>
+
+
+<div class="img-wall">
+    <img src="/img/AMD_Logo.png" class="front-page-img">
+    <img src="/img/Intel_Logo.png" class="front-page-img">
+    <img src="/img/Nvidia_Logo.png" class="front-page-img">
+</div>
+<p id="target-section" class="header-p">Разгледай</p>
+<div class="list_categories" >
+
+    <div class="category">
+        <img src="/img/amd-cpu-desktop-ryzen-5-6c-12t-5600x-3-7-4-6ghz-ma-294174.jpg">
+        <div class="category-name">
+
+            <p>Процесори</p>
+        </div>
+    </div>
+    <div class="category">
+        <img src="/img/RX580.png">
+        <div class="category-name">
+
+            <p>Видео Карти</p>
+        </div>
+    </div>
+    <div class="category">
+        <img src="/img/Asrockb450m.jpg">
+        <div class="category-name">
+            <p>Дънни платки</p>
+        </div>
+    </div>
+    <div class="category">
+        <img src="/img/PSU.jpg">
+        <div class="category-name">
+
+            <p>Захранване</p>
+        </div>
+    </div>
+    <div class="category">
+        <img src="/img/KingstonHyperX.webp">
+
+        <div class="category-name">
+
+            <p>РАМ</p>
+        </div>
+    </div>
+    <div class="category">
+        <img src="/img/HDD.webp">
+        <div class="category-name">
+
+            <p>Памет</p>
+        </div>
+    </div>
+    <div class="category">
+        <img src="/img/Case.jpg">
+        <div class="category-name">
+
+            <p>Кутии</p>
+        </div>
+    </div>
+    <div class="category">
+        <img src="/img/LogitechG102.jpg">
+        <div class="category-name">
+
+            <p>Мишки</p>
+        </div>
+    </div>
+    <div class="category">
+        <img src="/img/Klaviatura.jpg">
+        <div class="category-name">
+
+            <p>Клавиатури</p>
+        </div>
+    </div>
+    <div class="category">
+        <img src="/img/Slushalki.jpg">
+        <div class="category-name">
+
+            <p>Слушалки</p>
+        </div>
+    </div>
+</div>
+
+
+<div class="pcshop-content">
+
+
+    <div class="pcshop-image">
+        <img src="/img/pcIndex.webp" alt="Assorted PC Components">
+    </div>
+    <div class="descp2">
+    <div class="pcshop-description">
+            Открийте най-новото в света на компютърните технологии само при нас. В MatrixTech ние предлагаме широка гама от висококачествени компютърни компоненти и аксесоари, които ще отговорят на всички ваши изисквания – независимо дали сте геймъри, професионалисти или ентусиасти.
+            <br />
+            Не пропускайте и нашата селекция от качествени периферни устройства, включително мишки, клавиатури и слушалки, които са идеални за дълги игрови сесии или продуктивна работа. Посетете нашия магазин или нашия уебсайт и открийте перфектните продукти за вашите технологични нужди.
+        
+    </div>
+    <div class="pcshop-description">
+            Предлагаме:
+            <br />
+
+            - Графични карти: Изживейте ултимативното гейминг преживяване с нашите водещи в индустрията графични карти.
+            <br />
+            - Процесори: Повишете производителността на вашата система с най-новите и най-бързи процесори на пазара.
+            <br />
+
+            - Матерински платки: Основа за всяка мощна машина, нашите матерински платки предлагат стабилност и много функции.
+            <br />
+
+            - Оперативна памет: Ускорете вашата система с нашата високоскоростна RAM.
+            <br />
+
+            - Захранващи блокове: Надеждно захранване за вашите скъпоценни компоненти.
+            <br />
+
+            - Съхранение на данни: Решения за съхранение, които осигуряват бързина и сигурност на вашите данни.
+    </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        // Get all elements with class 'category'
+        var categories = document.querySelectorAll(".category");
+
+        // Loop through each category element
+        categories.forEach(function (category) {
+            // Attach click event listener
+            category.addEventListener("click", function () {
+                // Get the category name
+                var categoryName = this.querySelector(".category-name p").textContent;
+
+                // Redirect to the corresponding controller action based on the category name
+                switch (categoryName) {
+                    case "Процесори":
+                        window.location.href = "/CPUs/Index";
+                        break;
+                    case "Видео Карти":
+                        window.location.href = "/GPUs/Index";
+                        break;
+                    case "Дънни платки":
+                        window.location.href = "/Motherboards/Index";
+                        break;
+                    case "Захранване":
+                        window.location.href = "/PowerSupplys/Index";
+                        break;
+                    case "РАМ":
+                        window.location.href = "/RAMs/Index";
+                        break;
+                    case "Памет":
+                        window.location.href = "/Storages/Index";
+                        break;
+                    case "Кутии":
+                        window.location.href = "/Cases/Index";
+                        break;
+                    case "Слушалки":
+                        window.location.href = "/Headphones/Index";
+                        break;
+                    case "Мишки":
+                        window.location.href = "/Mouses/Index";
+                        break;
+                    case "Клавиатури":
+                        window.location.href = "/Keyboards/Index";
+                        break;
+                    default:
+
+                        break;
+                }
+            });
+        });
+    });
+
+</script>

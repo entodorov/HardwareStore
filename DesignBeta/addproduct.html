@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel</title>
+    <style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.admin-panel {
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 5px;
+}
+
+.admin-panel h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    background-color: #ff0000;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #a01010;
+}
+
+    </style>
+</head>
+<body>
+    <div class="admin-panel">
+        <h2>Product Management</h2>
+        <button onclick="location.href='/path-to-create-product'">Create Product</button>
+        <button onclick="location.href='/path-to-edit-product-page'">Edit Product</button>
+        <!-- The Delete Product functionality would typically require a form or JavaScript to specify which product to delete -->
+        <button onclick="location.href='/path-to-delete-product'">Delete Product</button>
+    </div>
+</body>
+</html>

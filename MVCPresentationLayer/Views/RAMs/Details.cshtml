@@ -1,0 +1,120 @@
+﻿@model BusinessLayer.Products.RAM
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+
+<link rel="stylesheet" href="~/css/CPUs/details.css" />
+
+
+<div class="view-container">
+    <div class="product-name">
+        <h1>@Model.Brand @Model.Model @Model.Size GB @Model.RAMType @Model.Speed MHz</h1>
+    </div>
+    <div class="product-img-info-cart">
+        <div class="product-img-info">
+            <div class="image-gallery">
+                <div class="main-image">
+                    <img src="data:image;base64,@System.Convert.ToBase64String(Model.Icon_img)" alt="RAM Image" id="main-image">
+                </div>
+                <div class="thumbnails">
+                    <img src="data:image;base64,@System.Convert.ToBase64String(Model.Icon_img)" onMouseOver="hoverImageChange('data:image;base64,@System.Convert.ToBase64String(Model.Icon_img)')" alt="">
+                    @for (var i = 0; i < Model.Images.Count; i++)
+                    {
+                        <img src="data:image;base64,@System.Convert.ToBase64String(Model.Images[i].Image_bytes)" onMouseOver="hoverImageChange('data:image;base64,@System.Convert.ToBase64String(Model.Images[i].Image_bytes)')">
+                    }
+                </div>
+            </div>
+            <div class="info">
+                <table>
+                    <tr>
+                        <th colspan="2">ХАРАКТЕРИСТИКИ</th>
+                    </tr>
+                    <tr>
+                        <td>Тип</td>
+                        <td>@Model.RAMType</td>
+                    </tr>
+                    <tr>
+                        <td>Размер (GB)</td>
+                        <td>@Model.Size</td>
+                    </tr>
+                    <tr>
+                        <td>Скорост (MHz)</td>
+                        <td>@Model.Speed</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="price">@Model.Price лв.</div>
+            <form method="post" asp-action="AddToCart">
+                <input type="hidden" name="id" asp-for="Id" value="@Model.Id" />
+                <button type="submit" class="add-to-cart">
+                    <span class="cart-icon">🛒</span>
+                    Добави в количката
+                </button>
+            </form>
+
+            <a asp-area="" asp-controller="Carts" asp-action="Details">
+                <button class="see-cart">
+                    🛒 Виж количката
+                </button>
+            </a>
+        </div>
+    </div>
+
+    <div class="description">
+        <div class="h">
+            <h>Описание</h>
+        </div>
+        <div class="p">
+            <p>
+                @Model.Description
+            </p>
+        </div>
+    </div>
+    <div class="description info2">
+        <div class="h">
+            <h>ХАРАКТЕРИСТИКИ</h>
+        </div>
+        <table>
+            <tr>
+                <td>Brand</td>
+                <td>@Model.Brand</td>
+            </tr>
+            <tr>
+                <td>Model</td>
+                <td>@Model.Model</td>
+            </tr>
+            <tr>
+                <td>Size (GB)</td>
+                <td>@Model.Size</td>
+            </tr>
+            <tr>
+                <td>Speed (MHz)</td>
+                <td>@Model.Speed</td>
+            </tr>
+            <tr>
+                <td>Type</td>
+                <td>@Model.RAMType</td>
+            </tr>
+        </table>
+    </div>
+
+</div>
+
+<script>
+    function hoverImageChange(src) {
+        var mainImage = document.getElementById('main-image');
+        mainImage.src = src;
+    }
+</script>
+
+
+
+
+
+
+

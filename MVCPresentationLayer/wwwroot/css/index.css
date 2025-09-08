@@ -1,0 +1,293 @@
+﻿
+
+.full-page-image {
+    background-image: url('/img/IndexPic.webp'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.overlay-text {
+    background: rgba(0, 0, 0, 0.5); 
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+    .overlay-text h1 {
+        font-size: 2.5rem;
+        margin-bottom: 10px;
+    }
+
+    .overlay-text p {
+        margin-bottom: 20px;
+    }
+
+.shop-now-button {
+    background-color: #008CBA;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    cursor:pointer;
+}
+
+    .shop-now-button:hover {
+        background-color: #005f73;
+    }
+
+
+@media (max-width: 600px) {
+    .overlay-text {
+        padding: 10px;
+    }
+
+        .overlay-text h1 {
+            font-size: 2rem;
+        }
+}
+
+
+
+
+
+
+.pcshop-header {
+    text-align: center;
+    padding: 20px;
+    background-color: #0073e6;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.pcshop-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    gap: 20px;
+    flex-direction:column;
+    
+}
+
+.pcshop-description {
+    /*flex: 1;*/
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    width: 35%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.25rem; 
+    line-height: 1.6; 
+    color: #333; 
+    text-align: left; 
+
+    margin-bottom: 50px;
+    margin-top: 40px;
+}
+    
+
+
+.pcshop-image {
+    flex: 1;
+    text-align: center;
+    position:relative;
+    width:100%;
+
+}
+
+.pcshop-image img {
+    width: 100%;
+    
+}
+
+@media (max-width: 768px) {
+    .pcshop-content {
+        flex-direction: column;
+    }
+}
+
+
+.descp2 {
+    display:flex;
+    justify-content:space-around;
+}
+
+
+
+.img-wall {
+    display: flex;
+    flex-direction: row;
+    
+}
+
+    .img-wall img {
+        display: block;
+        margin: auto;
+        width:auto;
+        padding-top:15px;
+        height:80px;
+    }
+
+.front-page-img {
+    height: 300px;
+    width: auto;
+}
+
+.header-p {
+    font-size: 35px;
+    background-color: white;
+    padding-bottom: 10px;
+    margin: 0;
+    padding-top: 40px;
+    
+    padding-bottom: 40px;
+    text-align: center;
+}
+
+.list_categories {
+    display: flex;
+    flex-direction: row;
+    background-color: white;
+    flex-wrap:wrap;
+    justify-content:space-around;
+    padding-bottom:20px;
+}
+
+.category {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-left:15px;
+    cursor:pointer;
+}
+
+    .category img {
+        max-height: 150px;
+        max-width: 150px;
+    }
+
+    .category .category-name {
+        flex-grow: 1;
+        align-content:flex-end;
+    }
+
+
+
+
+
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.product {
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    
+}
+
+    .product img {
+        width: 100%;
+        height: auto;
+    }
+
+.product-title {
+    color: #333;
+    font-size: 1.1em;
+    margin-bottom: 5px;
+}
+
+.price {
+    color: #e44d26;
+    font-size: 1.3em;
+    font-weight: bold;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 10px;
+    background: #e44d26;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+}
+
+    .btn:hover {
+        opacity: 0.9;
+    }
+
+
+@media only screen and (max-width: 1400px) {
+    .img-wall img {
+        display: block;
+        margin: auto;
+    }
+
+    .front-page-img {
+        height: 140px;
+        width: auto;
+    }
+
+    .category img {
+        max-height: 100px;
+        max-width: 100px;
+    }
+}
+
+@media only screen and (max-width: 650px) {
+    .img-wall {
+        flex-direction: column;
+    }
+}
+
+
+
+
+
+
+.admin-panel {
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 5px;
+    max-width:300px;
+}
+
+    .admin-panel h2 {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .admin-panel button {
+        display: block;
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        border: none;
+        background-color: #ff0000;
+        color: white;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 16px;
+    }
+
+        .admin-panel button:hover {
+            background-color: #a01010;
+        }

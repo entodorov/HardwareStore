@@ -1,0 +1,131 @@
+﻿@model BusinessLayer.Products.Case
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+
+<link rel="stylesheet" href="~/css/CPUs/details.css" />
+
+
+
+
+<div class="view-container">
+    <div class="product-name">
+        <h1>@Model.Brand @Model.Model - @Model.FormFactor</h1>
+    </div>
+    <div class="product-img-info-cart">
+        <div class="product-img-info">
+            <div class="image-gallery">
+                <div class="main-image">
+                    <img src="data:image;base64,@System.Convert.ToBase64String(Model.Icon_img)" alt="Case Image" id="main-image">
+                </div>
+                <div class="thumbnails">
+                    <img src="data:image;base64,@System.Convert.ToBase64String(Model.Icon_img)" onMouseOver="hoverImageChange('data:image;base64,@System.Convert.ToBase64String(Model.Icon_img)')" alt="">
+                    @for (var i = 0; i < Model.Images.Count; i++)
+                    {
+                        <img src="data:image;base64,@System.Convert.ToBase64String(Model.Images[i].Image_bytes)" onMouseOver="hoverImageChange('data:image;base64,@System.Convert.ToBase64String(Model.Images[i].Image_bytes)')">
+                    }
+                </div>
+            </div>
+            <div class="info">
+                <table>
+                    <tr>
+                        <th colspan="2">ХАРАКТЕРИСТИКИ</th>
+                    </tr>
+                    <tr>
+                        <td>Form Factor</td>
+                        <td>@Model.FormFactor</td>
+                    </tr>
+                    <tr>
+                        <td>Dimensions</td>
+                        <td>@Model.Dimensions</td>
+                    </tr>
+                    <tr>
+                        <td>Expansion Slots</td>
+                        <td>@Model.ExpansionSlots</td>
+                    </tr>
+                    
+                    <tr>
+                        <td>Included Fans</td>
+                        <td>@Model.IncludedFans</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+
+        <div class="product-card">
+            
+            <div class="price">@Model.Price лв.</div>
+            <form method="post" asp-action="AddToCart">
+                <input type="hidden" name="id" asp-for="Id" value="@Model.Id" />
+                <button type="submit" class="add-to-cart">
+                    <span class="cart-icon">🛒</span>
+                    Добави в количката
+                </button>
+            </form>
+
+            <a asp-area="" asp-controller="Carts" asp-action="Details">
+                <button class="see-cart">
+                    🛒 Виж количката
+                </button>
+            </a>
+        </div>
+    </div>
+
+    <div class="description">
+        <div class="h">
+            <h>Описание</h>
+        </div>
+        <div class="p">
+            <p>
+                @Model.Description
+            </p>
+        </div>
+    </div>
+    <div class="description info2">
+        <div class="h">
+            <h>ХАРАКТЕРИСТИКИ</h>
+        </div>
+        <table>
+            <tr>
+                <td>Brand</td>
+                <td>@Model.Brand</td>
+            </tr>
+            <tr>
+                <td>Model</td>
+                <td>@Model.Model</td>
+            </tr>
+            <tr>
+                <td>Form Factor</td>
+                <td>@Model.FormFactor</td>
+            </tr>
+            <tr>
+                <td>Dimensions</td>
+                <td>@Model.Dimensions</td>
+            </tr>
+            <tr>
+                <td>Expansion Slots</td>
+                <td>@Model.ExpansionSlots</td>
+            </tr>
+            <tr>
+                <td>Included Fans</td>
+                <td>@Model.IncludedFans</td>
+            </tr>
+        </table>
+    </div>
+
+
+</div>
+
+<script>
+    function hoverImageChange(src) {
+        var mainImage = document.getElementById('main-image');
+        mainImage.src = src;
+    }
+</script>
+
+
+
+
+

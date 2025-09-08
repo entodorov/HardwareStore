@@ -1,0 +1,45 @@
+﻿@using BusinessLayer.Products
+@model IEnumerable<BusinessLayer.Products.CPU>
+
+@{
+    ViewData["Title"] = "AdminPanel";
+}
+
+
+
+<link rel="stylesheet" href="~/css/CPUs/index.css" />
+
+
+
+
+    <a asp-area="" asp-controller="CPUs" asp-action="Create" class="btn">Създай</a>
+
+
+<div class="container">
+    <div class="product-grid">
+
+        @foreach (CPU item in Model)
+        {
+
+
+            <div class="product">
+                <img src="data:image;base64,@System.Convert.ToBase64String(item.Icon_img)" alt="CPU Image">
+                <h3 class="product-title">@item.Brand @item.Model</h3>
+                <div class="price">@item.Price лв.</div>
+                <div class="product-details">
+                    <span>Socket: @item.SocketType.ToString()</span>
+                    <span>Base Clock: @item.Speed</span>
+                    <span>Boost Clock: @item.BoostSpeed</span>
+                    <span>Cores: @item.Cores</span>
+                    <span>Threads: @item.Threats</span>
+
+                </div>
+                <a asp-action="Edit" asp-route-id="@item.Id" class="btn">Редактирай</a>
+            </div>
+
+        }
+    </div>
+</div>
+
+
+

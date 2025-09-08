@@ -1,0 +1,118 @@
+﻿@using BusinessLayer.Products
+@model IEnumerable<BusinessLayer.Products.Storage>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+
+<link rel="stylesheet" href="~/css/CPUs/index.css" />
+
+@if (ViewBag.IsSearch == null)
+{
+<link rel="stylesheet" href="/css/filters.css" />
+
+
+<div class="filter-box">
+    <form asp-action="Filter" method="GET">
+        <h3>Филтри</h3>
+
+        <label for="min-capacity">Min Capacity (GB):</label>
+        <input type="number" id="min-capacity" value="@ViewBag.MinCapacity" name="minCapacity" min="1" max="10000">
+
+        <label for="max-capacity">Max Capacity (GB):</label>
+        <input type="number" id="max-capacity" value="@ViewBag.MaxCapacity" name="maxCapacity" min="1" max="10000">
+
+        <label for="storage-type">Storage Type:</label>
+        <select id="storage-type" name="storageType">
+            <option value="All" selected>Всички</option>
+            @if (ViewBag.StorageType == null)
+            {
+                foreach (var type in ViewBag.StorageTypes as SelectList)
+                {
+                    <option value="@type.Value">@type.Text</option>
+                }
+            }
+            else
+            {
+                foreach (var type in ViewBag.StorageTypes as SelectList)
+                {
+                    if (type.Value == ViewBag.StorageType)
+                    {
+                        <option value="@type.Value" selected>@type.Text</option>
+                    }
+                    else
+                    {
+                        <option value="@type.Value">@type.Text</option>
+                    }
+                }
+            }
+        </select>
+
+        <label for="interface-type">Interface Type:</label>
+        <select id="interface-type" name="interfaceType">
+            <option value="All" selected>Всички</option>
+            @if (ViewBag.InterfaceType == null)
+            {
+                foreach (var type in ViewBag.InterfaceTypes as SelectList)
+                {
+                    <option value="@type.Value">@type.Text</option>
+                }
+            }
+            else
+            {
+                foreach (var type in ViewBag.InterfaceTypes as SelectList)
+                {
+                    if (type.Value == ViewBag.InterfaceType)
+                    {
+                        <option value="@type.Value" selected>@type.Text</option>
+                    }
+                    else
+                    {
+                        <option value="@type.Value">@type.Text</option>
+                    }
+                }
+            }
+        </select>
+
+        
+        <label for="min-read-speed">Min Read Speed (MB/s):</label>
+        <input type="number" id="min-read-speed" value="@ViewBag.MinReadSpeed" name="minReadSpeed" min="1" max="7000">
+
+
+        <label for="min-write-speed">Min Write Speed (MB/s):</label>
+        <input type="number" id="min-write-speed" value="@ViewBag.MinWriteSpeed" name="minWriteSpeed" min="1" max="7000">
+
+        
+        <button type="submit">Приложи филтрите</button>
+    </form>
+</div>
+
+}
+
+<div class="container">
+    <div class="product-grid">
+        @foreach (Storage item in Model)
+        {
+            <div class="product">
+                <img src="data:image;base64,@System.Convert.ToBase64String(item.Icon_img)" alt="Storage Image">
+                <div class="product-info-container">
+                <h3 class="product-title">@item.Brand @item.Model - @item.Capacity GB</h3>
+                <div class="price">@item.Price лв.</div>
+                <div class="product-details">
+                    <span>Type: @item.StorageType.ToString()</span>
+                    <span>Interface: @item.Interface.ToString()</span>
+                    <span>Read Speed: @item.ReadSpeed MB/s</span>
+                    <span>Write Speed: @item.WriteSpeed MB/s</span>
+                </div>
+                <a asp-action="Details" asp-route-id="@item.Id" class="btn">Отвори</a>
+            </div>
+            </div>
+        }
+    </div>
+</div>
+
+
+
+
+

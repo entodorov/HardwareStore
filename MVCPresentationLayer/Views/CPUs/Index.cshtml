@@ -1,0 +1,112 @@
+﻿@using BusinessLayer.Products
+@model IEnumerable<BusinessLayer.Products.CPU>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+
+<link rel="stylesheet" href="~/css/CPUs/index.css" />
+
+
+@if(ViewBag.IsSearch == null)
+{ 
+<link rel="stylesheet" href="~/css/filters.css" />
+
+
+
+<div class="filter-box">
+    <form asp-action="Filter" method="GET">
+        <h3>Филтри</h3>
+        <label for="min-speed">Min Speed (GHz):</label>
+        <input type="number" id="min-speed" value="@ViewBag.MinSpeed" name="minSpeed" step="0.1" min="1" max="5">
+
+        <label for="max-speed">Max Speed (GHz):</label>
+        <input type="number" id="max-speed" value="@ViewBag.MaxSpeed" name="maxSpeed" step="0.1" min="1" max="5">
+
+        <label for="min-cores">Min Cores:</label>
+        <input type="number" id="min-cores" value="@ViewBag.MinCores" name="minCores" min="1" max="20">
+
+        <label for="max-cores">Max Cores:</label>
+        <input type="number" id="max-cores" value="@ViewBag.MaxCores" name="maxCores" min="1" max="20">
+
+        <label for="min-threads">Min Threads:</label>
+        <input type="number" id="min-threads" value="@ViewBag.MinThreads" name="minThreads" min="1" max="40">
+
+        <label for="max-threads">Max Threads:</label>
+        <input type="number" id="max-threads" value="@ViewBag.MaxThreads" name="maxThreads" min="1" max="40">
+
+        <label for="socket-type">Socket Type:</label>
+        <select id="socket-type" name="socketType" >
+            <option value="All" selected>Всички</option>
+            @if (ViewBag.SocketType == null)
+            {
+                foreach (var type in ViewBag.SocketTypes as SelectList)
+                {
+
+                    <option value="@type.Value">@type.Text</option>
+
+
+                }
+            }
+            else
+            {
+                foreach (var type in ViewBag.SocketTypes as SelectList)
+                {
+                    if (type.Value == ViewBag.SocketType)
+                    {
+                        <option value="@type.Value" selected>@type.Text</option>
+                    }
+                    else
+                    {
+                        <option value="@type.Value">@type.Text</option>
+
+                    }
+                }
+            }
+        </select>
+
+        <button type="submit">Приложи филтрите</button>
+    </form>
+</div>
+}
+
+<div class="container">
+    <div class="product-grid">
+        
+        @foreach(CPU item in Model)
+        {
+            
+        
+        <div class="product">
+            <img src="data:image;base64,@System.Convert.ToBase64String(item.Icon_img)" alt="CPU Image">
+            <div class="product-info-container">
+            <h3 class="product-title">@item.Brand @item.Model</h3>
+            <div class="price">@item.Price лв.</div>
+            <div class="product-details">
+                <span>Socket: @item.SocketType.ToString()</span>
+                <span>Base Clock: @item.Speed</span>
+                <span>Boost Clock: @item.BoostSpeed</span>
+                <span>Cores: @item.Cores</span>
+                <span>Threads: @item.Threats</span>
+                
+            </div>
+                <a asp-action="Details" asp-route-id="@item.Id" class="btn">Отвори</a>
+        </div>
+        </div>
+        
+        }
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+

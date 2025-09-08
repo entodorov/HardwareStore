@@ -1,0 +1,82 @@
+﻿@model IEnumerable<BusinessLayer.Products.Keyboard>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+
+<link rel="stylesheet" href="~/css/CPUs/index.css" />
+
+
+@if (ViewBag.IsSearch == null)
+{
+<link rel="stylesheet" href="/css//filters.css" />
+
+
+<div class="filter-box">
+    <form asp-action="Filter" method="GET">
+        <h3>Филтри</h3>
+
+        <label for="keyboard-type">Keyboard Type:</label>
+        <select id="keyboard-type" name="keyboardType" >
+            <option value="All" selected>Всички</option>
+
+            @if (ViewBag.SelectedKeyboardTypeIndex == "")
+            {
+                foreach (var type in ViewBag.KeyboardTypes as SelectList)
+                {
+                    
+                        <option value="@type.Value">@type.Text</option>
+
+                    
+                }
+            }
+            else
+            {
+                foreach (var type in ViewBag.KeyboardTypes as SelectList)
+                {
+                    if (type.Value == ViewBag.SelectedKeyboardTypeIndex)
+                    {
+                        <option value="@type.Value" selected>@type.Text</option>
+                    }
+                    else
+                    {
+                        <option value="@type.Value" >@type.Text</option>
+
+                    }
+                }
+            }
+            
+        </select>
+
+        
+        <label for="switch-type">Switch Type:</label>
+        <input type="text" id="switch-type" name="switchType" value="@TempData["SwitchType"]" placeholder="e.g., Cherry MX Red">
+
+        <button type="submit">Приложи филтрите</button>
+    </form>
+</div>
+
+}
+
+<div class="container">
+    <div class="product-grid">
+        @foreach (var item in Model)
+        {
+            <div class="product">
+                <img src="data:image;base64,@System.Convert.ToBase64String(item.Icon_img)" alt="Keyboard Image">
+                <h3 class="product-title">@item.Brand @item.Model</h3>
+                <div class="price">@item.Price лв.</div>
+                <div class="product-details">
+                    <span>Type: @item.KeyboardType.ToString()</span>
+                    <span>Switch Type: @item.SwitchType</span>
+                </div>
+                <a asp-action="Details" asp-route-id="@item.Id" class="btn">Отвори</a>
+            </div>
+        }
+    </div>
+</div>
+
+
+
+

@@ -1,0 +1,226 @@
+﻿ @using BusinessLayer
+@model BusinessLayer.Cart
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+
+
+<link rel="stylesheet" href="~/css/Carts/details.css" />
+
+
+
+
+<div class="cart-view">
+    <div class="shopping-cart-overview">
+        <div class="shopping-cart-header">
+            <div class="cart-title">
+                <h1>Количка (@Model.Orders.Count)</h1>
+            </div>
+            <div class="cart-actions">
+                <form asp-action="SelectAll" asp-route-id="@Model.Id">
+                <button type="submit" class="select-all-button">Избери всички</button>
+                </form>
+                <form asp-action="DeleteSelected" asp-route-id="@Model.Id">
+
+                <button class="delete-selected-button">Изтрий избраните</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="shopping-items-container">
+            @foreach (Order order in Model.Orders) 
+            {
+                Product product = order.Product;
+                <div class="cart-item">
+                    <div class="item-select">
+
+                        <input type="checkbox" class="order-select-checkbox" id="item1" name="item1" data-order-id="@order.Id" @(order.IsSelected ? "checked" : "")>
+
+                        
+                    </div>
+                <div class="item-image">
+                        <img src="data:image;base64,@System.Convert.ToBase64String(product.Icon_img)"
+                         alt="product icon">
+                </div>
+                <div class="item-details">
+                        <h3 class="item-title">@product.Brand @product.Model</h3>
+                    <span class="item-variant">@product.Type.ToString()</span>
+                    <div class="price-and-quantity">
+                        <span class="item-price">@product.Price лв.</span>
+                        <div class="quantity-selector">
+                            <form method="post"  asp-action="QuantityChange" >
+
+                                    <button class="decrease">-</button>
+                                    <input type="hidden" name="id" asp-for="Id" value="@order.Id" />
+                                    <input name="quantity" type="number" value="@order.Quantity" min="1" class="quantity-input" readonly>
+                                    <button class="increase" >+</button>
+                                    
+                            </form>
+                        </div>
+                        <div class="right">
+                            <span class="item-total-price"> Total: @order.Price лв.</span>
+                            <form method="post"  asp-action="RemoveOrder">
+                                    <input type="hidden" name="id" asp-for="Id" value="@order.Id" />
+
+                                    <div class="delete-item" onclick="this.closest('form').submit();">
+                                <img src="/img/Delete.png" alt="delete">
+                            </div>
+                                        
+
+                                
+                                </form>
+                        </div>
+                    </div>
+
+                        <a asp-area="" asp-controller="@product.Type.ToString()s" asp-action="Details" asp-route-id="@product.Id" class="store-link">Виж в магазина</a>
+                </div>
+            </div>
+            }
+            
+
+
+        </div>
+    </div>
+
+    
+    <div class="shopping-cart-summary">
+
+
+        <div class="summary-box">
+            <h2>Обобщение</h2>
+            <div class="summary-item">
+                <span>Общо</span>
+                <span>@Model.Price лв.</span>
+            </div>
+            <div class="summary-item">
+                <span>Доставка</span>
+                <span>0 лв.</span>
+            </div>
+            <div class="summary-item">
+                <span>Спестени</span>
+                <span>Безплатна доставка</span>
+            </div>
+            <div class="summary-total">
+                <span>Крайна цена</span>
+                <strong>@Model.Price лв.</strong>
+            </div>
+            <div class="vat-info">
+                Със ДДС
+            </div>
+            <button class="checkout-button" id="checkout-button">Плати (@Model.Orders.Count)</button>
+        </div>
+
+
+        <div class="payment-methods">
+            <h3>Плати с</h3>
+            <div class="payment-icons">
+                <img src="/img/Visa.png" alt="Visa" class="payment-icon">
+                <img src="/img/MasterCard.png" alt="MasterCard" class="payment-icon">
+
+            </div>
+        </div>
+
+
+    </div>
+
+</div>
+
+
+
+<script>
+
+
+
+    document.addEventListener('DOMContentLoaded', function () {
+        var debounceTimer;
+
+        function handleButtonClick(event, increment) {
+            // Prevent default action to avoid any form submission by the button itself
+            event.preventDefault();
+
+            // Find the closest parent form of the clicked button
+            var form = event.currentTarget.closest('form');
+
+            // Find the input related to the clicked button
+            var input = event.currentTarget.closest('.cart-item').querySelector('.quantity-input');
+            var currentValue = parseInt(input.value, 10); // Parse the current value to an integer
+
+            // Increment or decrement the value based on the button clicked
+            if (increment) {
+                currentValue += 1;
+            } else {
+                if (currentValue > 1) {
+                    currentValue -= 1;
+                }
+            }
+
+            // Set the new value back to the input
+            input.value = currentValue;
+
+            // Clear any existing debounce timer
+            clearTimeout(debounceTimer);
+
+            // Set a new debounce timer to submit the form after 3 seconds
+            debounceTimer = setTimeout(function () {
+                form.submit();
+            },1000);
+        }
+
+        document.querySelectorAll('.increase').forEach(function (button) {
+            button.addEventListener('click', function (event) {
+                handleButtonClick(event, true);
+            });
+        });
+
+        document.querySelectorAll('.decrease').forEach(function (button) {
+            button.addEventListener('click', function (event) {
+                handleButtonClick(event, false);
+            });
+        });
+
+
+        //Checkbox update
+
+        var checkboxes = document.querySelectorAll('.order-select-checkbox');
+
+        checkboxes.forEach(function (checkbox) {
+            checkbox.addEventListener('change', function () {
+                var orderId = this.getAttribute('data-order-id');
+                var isSelected = this.checked;
+
+                // AJAX POST Request
+                $.ajax({
+                    url: '@Url.Action("UpdateCheckbox", "Carts")', 
+                    type: 'POST',
+                    data: { id: orderId, isSelected: isSelected },
+                    success: function (response) {
+                        location.reload();
+                        console.log('Order updated successfully:', response);
+                    },
+                    error: function (error) {
+                        console.error('Error updating order:', error);
+                    }
+                });
+            });
+        });
+
+
+
+        var checkoutbtn = document.getElementById('checkout-button');
+        checkoutbtn.addEventListener('click', function (event) {
+            window.location.href = '/Transactions/Create';
+        });
+
+
+    });
+
+
+
+
+
+    
+
+</script>
+

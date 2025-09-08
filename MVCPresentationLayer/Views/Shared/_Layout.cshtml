@@ -1,0 +1,162 @@
+﻿@using Microsoft.AspNetCore.Identity
+@using BusinessLayer
+
+
+@inject SignInManager<User> SignInManager
+@inject UserManager<User> UserManager
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - MatrixTech</title>
+    
+    <link rel="stylesheet" href="~/css/navbar.css" asp-append-version="true" />
+    
+</head>
+<body>
+    <header>
+        
+
+
+
+
+
+        <div class="navbar">
+            <a asp-area="" asp-controller="Home" asp-action="index" class="logo">matrixstech.com</a>
+            <div class="menu-items">
+                
+                <div class="dropdown">
+                    <a href="javascript:void(0)" class="navbar-btn">Компоненти</a>
+                    <div class="dropdown-content">
+                        @if (User.IsInRole("Administrator"))
+                        {
+                            <a asp-area="" asp-controller="CPUs" asp-action="AdminPanel">CPU</a>
+                            <a asp-area="" asp-controller="GPUs" asp-action="AdminPanel">GPU</a>
+                            <a asp-area="" asp-controller="Motherboards" asp-action="AdminPanel">Motherboard</a>
+                            <a asp-area="" asp-controller="Storages" asp-action="AdminPanel">Storage</a>
+                            <a asp-area="" asp-controller="PowerSupplys" asp-action="AdminPanel">PSU</a>
+                            <a asp-area="" asp-controller="Rams" asp-action="AdminPanel">RAM</a>
+                            <a asp-area="" asp-controller="Cases" asp-action="AdminPanel">Case</a>
+
+                        }
+                        else
+                        {
+                        <a asp-area="" asp-controller="CPUs" asp-action="index">CPU</a>
+                        <a asp-area="" asp-controller="GPUs" asp-action="index">GPU</a>
+                        <a asp-area="" asp-controller="Motherboards" asp-action="index">Motherboard</a>
+                        <a asp-area="" asp-controller="Storages" asp-action="index">Storage</a>
+                        <a asp-area="" asp-controller="PowerSupplys" asp-action="index">PSU</a>
+                        <a asp-area="" asp-controller="Rams" asp-action="index">RAM</a>
+                        <a asp-area="" asp-controller="Cases" asp-action="index">Case</a>
+                        }
+                    </div>
+                </div>
+                
+                <div class="dropdown">
+                    <a href="javascript:void(0)" class="navbar-btn">Аксесоари</a>
+                    <div class="dropdown-content">
+                        
+                        @if (User.IsInRole("Administrator"))
+                        {
+                            <a asp-area="" asp-controller="Mouses" asp-action="AdminPanel">Mice</a>
+                            <a asp-area="" asp-controller="Headphones" asp-action="AdminPanel">Headphones</a>
+                            <a asp-area="" asp-controller="Keyboards" asp-action="AdminPanel">Keyboards</a>
+                            
+
+                        }
+                        else
+                        {
+                            <a asp-area="" asp-controller="Mouses" asp-action="index">Mice</a>
+                            <a asp-area="" asp-controller="Headphones" asp-action="index">Headphones</a>
+                            <a asp-area="" asp-controller="Keyboards" asp-action="index">Keyboards</a>
+                            
+                        }
+                    </div>
+                </div>
+
+
+
+                
+
+                <a asp-area="" asp-controller="Home" asp-action="AboutUs" class="navbar-btn">За нас</a>
+            </div>
+            <div class="right-items">
+                <a class="right-items-a tel" href="tel:+359887413331">+359 88 741 3331</a>
+
+
+
+                @if (SignInManager.IsSignedIn(User))
+                {
+
+                    <div class="dropdown">
+                        <a href="javascript:void(0)" class="right-items-a">Моят профил</a>
+                        <div class="dropdown-content-right">
+
+                            <a asp-area="Identity" asp-page="/Account/Logout">Излез</a>
+
+                        </div>
+                    </div>
+
+                    <a asp-area="" asp-controller="Carts" asp-action="Details">
+                        <img id="cart-img" src="/img/cart.png" alt="cart">
+                    </a>
+                }
+                else
+                {
+                    
+                    <div class="dropdown">
+                        <a href="javascript:void(0)" class="right-items-a">Моят профил</a>
+                        <div class="dropdown-content-right">
+
+                            <a asp-area="Identity" asp-page="/Account/Register">Регистриране</a>
+                            <a asp-area="Identity" asp-page="/Account/Login">Влизане</a>
+
+                        </div>
+                    </div>
+                }
+                
+                
+
+
+
+
+            </div>
+        </div>
+        <div class="search-container">
+            <form asp-action="Search">
+            <div class="search-box">
+                <input type="text" class="search-input" name="search" placeholder="Търсете в категорията..." required>
+                <button type="submit" class="search-button">Търси</button>
+            </div>
+        </form>
+        </div>
+    </header>
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>Свържете се с нас: support@MatrixTech.com</p>
+            <p>Телефон: +359 88 741 3331</p>
+            <p>&copy; 2024 MatrixTech.com</p>
+            
+        </div>
+    </footer>
+
+
+
+
+    
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

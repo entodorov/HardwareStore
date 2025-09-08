@@ -1,0 +1,46 @@
+﻿@using BusinessLayer.Products
+@model IEnumerable<BusinessLayer.Products.Motherboard>
+
+@{
+    ViewData["Title"] = "AdminPanel";
+}
+
+
+
+<link rel="stylesheet" href="~/css/CPUs/index.css" />
+
+
+
+
+    <a asp-area="" asp-controller="Motherboards" asp-action="Create" class="btn">Създай</a>
+
+
+<div class="container">
+    <div class="product-grid">
+        @foreach (Motherboard item in Model)
+        {
+            <div class="product">
+                
+                <img src="data:image;base64,@System.Convert.ToBase64String(item.Icon_img)" alt="Motherboard Image">
+                
+                <h3 class="product-title">@item.Brand @item.Model</h3>
+                
+                <div class="price">@item.Price лв.</div>
+                <div class="product-details">
+                    
+                    <span>Form Factor: @item.FormFactor.ToString()</span>
+                    <span>Socket Type: @item.SocketType</span>
+                    <span>Chipset: @item.Chipset</span>
+                    <span>Memory Slots: @item.MemorySlots</span>
+                    <span>Max Memory: @item.MaxMemory GB</span>
+                </div>
+                
+                <a asp-action="Edit" asp-route-id="@item.Id" class="btn">Редактирай</a>
+            </div>
+        }
+    </div>
+</div>
+
+
+
+

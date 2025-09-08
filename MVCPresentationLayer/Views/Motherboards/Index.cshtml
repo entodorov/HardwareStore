@@ -1,0 +1,103 @@
+﻿@using BusinessLayer.Products
+@model IEnumerable<BusinessLayer.Products.Motherboard>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+
+
+<link rel="stylesheet" href="~/css/CPUs/index.css" />
+
+
+
+@if (ViewBag.IsSearch == null)
+{
+<link rel="stylesheet" href="~/css/filters.css" />
+
+
+
+<div class="filter-box">
+    <form asp-action="Filter" method="GET">
+        <h3>Филтри</h3>
+
+        <label for="form-factor">Form Factor:</label>
+        <select id="form-factor" name="formFactor" >
+            <option value="All" selected>Всички</option>
+            @if (ViewBag.FormFactor == null)
+            {
+                foreach (var type in ViewBag.FormFactors as SelectList)
+                {
+                    <option value="@type.Value">@type.Text</option>
+                }
+            }
+            else
+            {
+                foreach (var type in ViewBag.FormFactors as SelectList)
+                {
+                    if (type.Value == ViewBag.FormFactor)
+                    {
+                        <option value="@type.Value" selected>@type.Text</option>
+                    }
+                    else
+                    {
+                        <option value="@type.Value">@type.Text</option>
+                    }
+                }
+            }
+        </select>
+
+        <label for="socket-type">Socket Type:</label>
+        <input type="text" id="socket-type" value="@ViewBag.SocketType" name="socketType">
+
+        <label for="chipset">Chipset:</label>
+        <input type="text" id="chipset" value="@ViewBag.Chipset" name="chipset">
+
+        <label for="memory-slots">Min Memory Slots:</label>
+        <input type="number" id="memory-slots" value="@ViewBag.MemorySlots" name="memorySlots" min="1" max="8">
+
+        <label for="min-memory">Min Memory (GB):</label>
+        <input type="number" id="min-memory" value="@ViewBag.MinMemory" name="minMemory" min="1" max="128">
+
+        
+
+        <button type="submit">Приложи филтрите</button>
+    </form>
+</div>
+
+
+}
+
+<div class="container">
+    <div class="product-grid">
+        @foreach (Motherboard item in Model)
+        {
+            <div class="product">
+                
+                <img src="data:image;base64,@System.Convert.ToBase64String(item.Icon_img)" alt="Motherboard Image">
+                
+                <h3 class="product-title">@item.Brand @item.Model</h3>
+                
+                <div class="price">@item.Price лв.</div>
+                <div class="product-details">
+                    
+                    <span>Form Factor: @item.FormFactor.ToString()</span>
+                    <span>Socket Type: @item.SocketType</span>
+                    <span>Chipset: @item.Chipset</span>
+                    <span>Memory Slots: @item.MemorySlots</span>
+                    <span>Max Memory: @item.MaxMemory GB</span>
+                </div>
+                
+                <a asp-action="Details" asp-route-id="@item.Id" class="btn">Отвори</a>
+            </div>
+        }
+    </div>
+</div>
+
+
+
+
+
+
+
+

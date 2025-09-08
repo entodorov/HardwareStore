@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CPU Shop</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f4f4f4;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px 0;
+        }
+        .product {
+            background: #fff;
+            border: 1px solid #ddd;
+            padding: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .product img {
+            width: 100%;
+            height: auto;
+        }
+        .product-title {
+            color: #333;
+            font-size: 1.1em;
+            margin-bottom: 5px;
+        }
+        .price {
+            color: #e44d26;
+            font-size: 1.3em;
+            font-weight: bold;
+        }
+        .product-details {
+            margin-top: 10px;
+        }
+        .product-details span {
+            display: block;
+            color: #666;
+        }
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            margin-top: 10px;
+            background: #e44d26;
+            color: white;
+            text-decoration: none;
+            text-align: center;
+        }
+        .btn:hover {
+            opacity: 0.9;
+        }
+
+
+
+
+
+        .search-container {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.search-container input[type="text"] {
+    width: 40%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+.search-container button {
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.search-container button:hover {
+    background-color: #0056b3;
+}
+
+
+
+
+/* Responsive adjustments */
+@media only screen and (max-width: 768px) {
+    .container, .search-container input[type="text"] {
+        width: 90%;
+    }
+    .search-container input[type="text"], .search-container button {
+        width: auto;
+        flex-grow: 1;
+    }
+    .product-grid {
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    }
+    .product-title, .price {
+        font-size: 1em;
+    }
+    .btn {
+        padding: 8px 16px;
+    }
+}
+
+@media only screen and (max-width: 480px) {
+    .search-container {
+        flex-direction: column;
+    }
+    .search-container input[type="text"], .search-container button {
+        width: 100%;
+        margin: 5px 0;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <div class="search-container">
+        <input type="text" placeholder="Search for shoes..." id="shoeSearch">
+        <button onclick="searchShoes()">Search</button>
+    </div>
+    <div class="container">
+        <div class="product-grid">
+            <!-- Repeat this block for each product (CPU) -->
+            <div class="product">
+                <img src="amd-cpu-desktop-ryzen-5-6c-12t-5600x-3-7-4-6ghz-ma-294174.jpg" alt="CPU Image">
+                <h3 class="product-title">Processor AMD Ryzen 5 5600X (3.7GHz)</h3>
+                <div class="price">340 лв.</div>
+                <div class="product-details">
+                    <span>Socket: AM4</span>
+                    <span>Base Clock: 3.70 GHz</span>
+                    <span>Boost Clock: 4.60 GHz</span>
+                    <span>Cores: 6</span>
+                    <span>Threads: 12</span>
+                    <!-- ... other details ... -->
+                </div>
+                <a href="product-link-url" class="btn">View More</a>
+            </div>
+            <!-- ... other products ... -->
+
+
+            <div class="product">
+                <img src="amd-cpu-desktop-ryzen-5-6c-12t-5600x-3-7-4-6ghz-ma-294174.jpg" alt="CPU Image">
+                <h3 class="product-title">Processor AMD Ryzen 5 5600X (3.7GHz)</h3>
+                <div class="price">3900 лв.</div>
+                <div class="product-details">
+                    <span>Socket: AM4</span>
+                    <span>Base Clock: 3.70 GHz</span>
+                    <span>Boost Clock: 4.60 GHz</span>
+                    <span>Cores: 6</span>
+                    <span>Threads: 12</span>
+                    <!-- ... other details ... -->
+                </div>
+                <a href="product-link-url" class="btn">View More</a>
+            </div>
+            <div class="product">
+                <img src="amd-cpu-desktop-ryzen-5-6c-12t-5600x-3-7-4-6ghz-ma-294174.jpg" alt="CPU Image">
+                <h3 class="product-title">Processor AMD Ryzen 5 5600X (3.7GHz)</h3>
+                <div class="price">900 лв.</div>
+                <div class="product-details">
+                    <span>Socket: AM4</span>
+                    <span>Base Clock: 3.70 GHz</span>
+                    <span>Boost Clock: 4.60 GHz</span>
+                    <span>Cores: 6</span>
+                    <span>Threads: 12</span>
+                    <!-- ... other details ... -->
+                </div>
+                <a href="product-link-url" class="btn">View More</a>
+            </div>
+            <div class="product">
+                <img src="amd-cpu-desktop-ryzen-5-6c-12t-5600x-3-7-4-6ghz-ma-294174.jpg" alt="CPU Image">
+                <h3 class="product-title">Processor AMD Ryzen 5 5600X (3.7GHz)</h3>
+                <div class="price">300 лв.</div>
+                <div class="product-details">
+                    <span>Socket: AM4</span>
+                    <span>Base Clock: 3.70 GHz</span>
+                    <span>Boost Clock: 4.60 GHz</span>
+                    <span>Cores: 6</span>
+                    <span>Threads: 12</span>
+                    <!-- ... other details ... -->
+                </div>
+                <a href="product-link-url" class="btn">View More</a>
+            </div>
+            <div class="product">
+                <img src="amd-cpu-desktop-ryzen-5-6c-12t-5600x-3-7-4-6ghz-ma-294174.jpg" alt="CPU Image">
+                <h3 class="product-title">Processor AMD Ryzen 5 5600X (3.7GHz)</h3>
+                <div class="price">3490</div>
+                <div class="product-details">
+                    <span>Socket: AM4</span>
+                    <span>Base Clock: 3.70 GHz</span>
+                    <span>Boost Clock: 4.60 GHz</span>
+                    <span>Cores: 6</span>
+                    <span>Threads: 12</span>
+                    <!-- ... other details ... -->
+                </div>
+                <a href="product-link-url" class="btn">View More</a>
+            </div>
+            <div class="product">
+                <img src="amd-cpu-desktop-ryzen-5-6c-12t-5600x-3-7-4-6ghz-ma-294174.jpg" alt="CPU Image">
+                <h3 class="product-title">Processor AMD Ryzen 5 5600X (3.7GHz)</h3>
+                <div class="price">34900</div>
+                <div class="product-details">
+                    <span>Socket: AM4</span>
+                    <span>Base Clock: 3.70 GHz</span>
+                    <span>Boost Clock: 4.60 GHz</span>
+                    <span>Cores: 6</span>
+                    <span>Threads: 12</span>
+                    <!-- ... other details ... -->
+                </div>
+                <a href="product-link-url" class="btn">View More</a>
+            </div>
+            <div class="product">
+                <img src="amd-cpu-desktop-ryzen-5-6c-12t-5600x-3-7-4-6ghz-ma-294174.jpg" alt="CPU Image">
+                <h3 class="product-title">Processor AMD Ryzen 5 5600X (3.7GHz)</h3>
+                <div class="price">34900</div>
+                <div class="product-details">
+                    <span>Socket: AM4</span>
+                    <span>Base Clock: 3.70 GHz</span>
+                    <span>Boost Clock: 4.60 GHz</span>
+                    <span>Cores: 6</span>
+                    <span>Threads: 12</span>
+                    <!-- ... other details ... -->
+                </div>
+                <a href="product-link-url" class="btn">View More</a>
+            </div>
+            <div class="product">
+                <img src="amd-cpu-desktop-ryzen-5-6c-12t-5600x-3-7-4-6ghz-ma-294174.jpg" alt="CPU Image">
+                <h3 class="product-title">Processor AMD Ryzen 5 5600X (3.7GHz)</h3>
+                <div class="price">34900</div>
+                <div class="product-details">
+                    <span>Socket: AM4</span>
+                    <span>Base Clock: 3.70 GHz</span>
+                    <span>Boost Clock: 4.60 GHz</span>
+                    <span>Cores: 6</span>
+                    <span>Threads: 12</span>
+                    <!-- ... other details ... -->
+                </div>
+                <a href="product-link-url" class="btn">View More</a>
+            </div>
+            <div class="product">
+                <img src="amd-cpu-desktop-ryzen-5-6c-12t-5600x-3-7-4-6ghz-ma-294174.jpg" alt="CPU Image">
+                <h3 class="product-title">Processor AMD Ryzen 5 5600X (3.7GHz)</h3>
+                <div class="price">34900</div>
+                <div class="product-details">
+                    <span>Socket: AM4</span>
+                    <span>Base Clock: 3.70 GHz</span>
+                    <span>Boost Clock: 4.60 GHz</span>
+                    <span>Cores: 6</span>
+                    <span>Threads: 12</span>
+                    <!-- ... other details ... -->
+                </div>
+                <a href="product-link-url" class="btn">View More</a>
+            </div>
+
+
+
+
+
+
+        </div>
+    </div>
+</body>
+</html>

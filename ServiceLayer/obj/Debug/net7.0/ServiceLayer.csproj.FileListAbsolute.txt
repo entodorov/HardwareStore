@@ -1,0 +1,110 @@
+C:\Users\Myumyun\Desktop\New folder (4)\crockswear-main\ServiceLayer\bin\Debug\net7.0\NUnit3.TestAdapter.dll
+C:\Users\Myumyun\Desktop\New folder (4)\crockswear-main\ServiceLayer\bin\Debug\net7.0\NUnit3.TestAdapter.pdb
+C:\Users\Myumyun\Desktop\New folder (4)\crockswear-main\ServiceLayer\bin\Debug\net7.0\nunit.engine.dll
+C:\Users\Myumyun\Desktop\New folder (4)\crockswear-main\ServiceLayer\bin\Debug\net7.0\nunit.engine.api.dll
+C:\Users\Myumyun\Desktop\New folder (4)\crockswear-main\ServiceLayer\bin\Debug\net7.0\nunit.engine.core.dll
+C:\Users\Myumyun\Desktop\New folder (4)\crockswear-main\ServiceLayer\bin\Debug\net7.0\testcentric.engine.metadata.dll
+C:\Users\Myumyun\Desktop\New folder (4)\crockswear-main\ServiceLayer\bin\Debug\net7.0\ServiceLayer.deps.json
+C:\Users\Myumyun\Desktop\New folder (4)\crockswear-main\ServiceLayer\bin\Debug\net7.0\ServiceLayer.runtimeconfig.json
+C:\Users\Myumyun\Desktop\New folder (4)\crockswear-main\ServiceLayer\bin\Debug\net7.0\ServiceLayer.dll
+C:\Users\Myumyun\Desktop\New folder (4)\crockswear-main\ServiceLayer\bin\Debug\net7.0\ServiceLayer.pdb
+C:\Users\Myumyun\Desktop\New folder (4)\crockswear-main\ServiceLayer\bin\Debug\net7.0\BusinessLayer.dll
+C:\Users\Myumyun\Desktop\New folder (4)\crockswear-main\ServiceLayer\bin\Debug\net7.0\DataLayer.dll
+C:\Users\Myumyun\Desktop\New folder (4)\crockswear-main\ServiceLayer\bin\Debug\net7.0\BusinessLayer.pdb
+C:\Users\Myumyun\Desktop\New folder (4)\crockswear-main\ServiceLayer\bin\Debug\net7.0\DataLayer.pdb
+C:\Users\Myumyun\Desktop\New folder (4)\crockswear-main\ServiceLayer\obj\Debug\net7.0\ServiceLayer.csproj.AssemblyReference.cache
+C:\Users\Myumyun\Desktop\New folder (4)\crockswear-main\ServiceLayer\obj\Debug\net7.0\ServiceLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Myumyun\Desktop\New folder (4)\crockswear-main\ServiceLayer\obj\Debug\net7.0\ServiceLayer.AssemblyInfoInputs.cache
+C:\Users\Myumyun\Desktop\New folder (4)\crockswear-main\ServiceLayer\obj\Debug\net7.0\ServiceLayer.AssemblyInfo.cs
+C:\Users\Myumyun\Desktop\New folder (4)\crockswear-main\ServiceLayer\obj\Debug\net7.0\ServiceLayer.csproj.CoreCompileInputs.cache
+C:\Users\Myumyun\Desktop\New folder (4)\crockswear-main\ServiceLayer\obj\Debug\net7.0\ServiceLayer.csproj.CopyComplete
+C:\Users\Myumyun\Desktop\New folder (4)\crockswear-main\ServiceLayer\obj\Debug\net7.0\ServiceLayer.dll
+C:\Users\Myumyun\Desktop\New folder (4)\crockswear-main\ServiceLayer\obj\Debug\net7.0\refint\ServiceLayer.dll
+C:\Users\Myumyun\Desktop\New folder (4)\crockswear-main\ServiceLayer\obj\Debug\net7.0\ServiceLayer.pdb
+C:\Users\Myumyun\Desktop\New folder (4)\crockswear-main\ServiceLayer\obj\Debug\net7.0\ServiceLayer.genruntimeconfig.cache
+C:\Users\Myumyun\Desktop\New folder (4)\crockswear-main\ServiceLayer\obj\Debug\net7.0\ref\ServiceLayer.dll
+C:\Users\Myumyun\Desktop\New folder (5)\CrocksWear-main\ServiceLayer\bin\Debug\net7.0\NUnit3.TestAdapter.dll
+C:\Users\Myumyun\Desktop\New folder (5)\CrocksWear-main\ServiceLayer\bin\Debug\net7.0\NUnit3.TestAdapter.pdb
+C:\Users\Myumyun\Desktop\New folder (5)\CrocksWear-main\ServiceLayer\bin\Debug\net7.0\nunit.engine.dll
+C:\Users\Myumyun\Desktop\New folder (5)\CrocksWear-main\ServiceLayer\bin\Debug\net7.0\nunit.engine.api.dll
+C:\Users\Myumyun\Desktop\New folder (5)\CrocksWear-main\ServiceLayer\bin\Debug\net7.0\nunit.engine.core.dll
+C:\Users\Myumyun\Desktop\New folder (5)\CrocksWear-main\ServiceLayer\bin\Debug\net7.0\testcentric.engine.metadata.dll
+C:\Users\Myumyun\Desktop\New folder (5)\CrocksWear-main\ServiceLayer\bin\Debug\net7.0\ServiceLayer.deps.json
+C:\Users\Myumyun\Desktop\New folder (5)\CrocksWear-main\ServiceLayer\bin\Debug\net7.0\ServiceLayer.runtimeconfig.json
+C:\Users\Myumyun\Desktop\New folder (5)\CrocksWear-main\ServiceLayer\bin\Debug\net7.0\ServiceLayer.dll
+C:\Users\Myumyun\Desktop\New folder (5)\CrocksWear-main\ServiceLayer\bin\Debug\net7.0\ServiceLayer.pdb
+C:\Users\Myumyun\Desktop\New folder (5)\CrocksWear-main\ServiceLayer\bin\Debug\net7.0\BusinessLayer.dll
+C:\Users\Myumyun\Desktop\New folder (5)\CrocksWear-main\ServiceLayer\bin\Debug\net7.0\DataLayer.dll
+C:\Users\Myumyun\Desktop\New folder (5)\CrocksWear-main\ServiceLayer\bin\Debug\net7.0\BusinessLayer.pdb
+C:\Users\Myumyun\Desktop\New folder (5)\CrocksWear-main\ServiceLayer\bin\Debug\net7.0\DataLayer.pdb
+C:\Users\Myumyun\Desktop\New folder (5)\CrocksWear-main\ServiceLayer\obj\Debug\net7.0\ServiceLayer.csproj.AssemblyReference.cache
+C:\Users\Myumyun\Desktop\New folder (5)\CrocksWear-main\ServiceLayer\obj\Debug\net7.0\ServiceLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Myumyun\Desktop\New folder (5)\CrocksWear-main\ServiceLayer\obj\Debug\net7.0\ServiceLayer.AssemblyInfoInputs.cache
+C:\Users\Myumyun\Desktop\New folder (5)\CrocksWear-main\ServiceLayer\obj\Debug\net7.0\ServiceLayer.AssemblyInfo.cs
+C:\Users\Myumyun\Desktop\New folder (5)\CrocksWear-main\ServiceLayer\obj\Debug\net7.0\ServiceLayer.csproj.CoreCompileInputs.cache
+C:\Users\Myumyun\Desktop\New folder (5)\CrocksWear-main\ServiceLayer\obj\Debug\net7.0\ServiceLayer.csproj.CopyComplete
+C:\Users\Myumyun\Desktop\New folder (5)\CrocksWear-main\ServiceLayer\obj\Debug\net7.0\ServiceLayer.dll
+C:\Users\Myumyun\Desktop\New folder (5)\CrocksWear-main\ServiceLayer\obj\Debug\net7.0\refint\ServiceLayer.dll
+C:\Users\Myumyun\Desktop\New folder (5)\CrocksWear-main\ServiceLayer\obj\Debug\net7.0\ServiceLayer.pdb
+C:\Users\Myumyun\Desktop\New folder (5)\CrocksWear-main\ServiceLayer\obj\Debug\net7.0\ServiceLayer.genruntimeconfig.cache
+C:\Users\Myumyun\Desktop\New folder (5)\CrocksWear-main\ServiceLayer\obj\Debug\net7.0\ref\ServiceLayer.dll
+D:\Projects\Github Repositories\CrocksWear\ServiceLayer\bin\Debug\net7.0\ServiceLayer.deps.json
+D:\Projects\Github Repositories\CrocksWear\ServiceLayer\bin\Debug\net7.0\ServiceLayer.runtimeconfig.json
+D:\Projects\Github Repositories\CrocksWear\ServiceLayer\bin\Debug\net7.0\ServiceLayer.dll
+D:\Projects\Github Repositories\CrocksWear\ServiceLayer\bin\Debug\net7.0\ServiceLayer.pdb
+D:\Projects\Github Repositories\CrocksWear\ServiceLayer\bin\Debug\net7.0\BusinessLayer.dll
+D:\Projects\Github Repositories\CrocksWear\ServiceLayer\bin\Debug\net7.0\DataLayer.dll
+D:\Projects\Github Repositories\CrocksWear\ServiceLayer\bin\Debug\net7.0\BusinessLayer.pdb
+D:\Projects\Github Repositories\CrocksWear\ServiceLayer\bin\Debug\net7.0\DataLayer.pdb
+D:\Projects\Github Repositories\CrocksWear\ServiceLayer\obj\Debug\net7.0\ServiceLayer.csproj.AssemblyReference.cache
+D:\Projects\Github Repositories\CrocksWear\ServiceLayer\obj\Debug\net7.0\ServiceLayer.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Github Repositories\CrocksWear\ServiceLayer\obj\Debug\net7.0\ServiceLayer.AssemblyInfoInputs.cache
+D:\Projects\Github Repositories\CrocksWear\ServiceLayer\obj\Debug\net7.0\ServiceLayer.AssemblyInfo.cs
+D:\Projects\Github Repositories\CrocksWear\ServiceLayer\obj\Debug\net7.0\ServiceLayer.csproj.CoreCompileInputs.cache
+D:\Projects\Github Repositories\CrocksWear\ServiceLayer\obj\Debug\net7.0\ServiceLayer.sourcelink.json
+D:\Projects\Github Repositories\CrocksWear\ServiceLayer\obj\Debug\net7.0\ServiceLayer.csproj.CopyComplete
+D:\Projects\Github Repositories\CrocksWear\ServiceLayer\obj\Debug\net7.0\ServiceLayer.dll
+D:\Projects\Github Repositories\CrocksWear\ServiceLayer\obj\Debug\net7.0\refint\ServiceLayer.dll
+D:\Projects\Github Repositories\CrocksWear\ServiceLayer\obj\Debug\net7.0\ServiceLayer.pdb
+D:\Projects\Github Repositories\CrocksWear\ServiceLayer\obj\Debug\net7.0\ServiceLayer.genruntimeconfig.cache
+D:\Projects\Github Repositories\CrocksWear\ServiceLayer\obj\Debug\net7.0\ref\ServiceLayer.dll
+D:\Projects\Github Repositories\HardwareStore\ServiceLayer\bin\Debug\net7.0\ServiceLayer.deps.json
+D:\Projects\Github Repositories\HardwareStore\ServiceLayer\bin\Debug\net7.0\ServiceLayer.runtimeconfig.json
+D:\Projects\Github Repositories\HardwareStore\ServiceLayer\bin\Debug\net7.0\ServiceLayer.dll
+D:\Projects\Github Repositories\HardwareStore\ServiceLayer\bin\Debug\net7.0\ServiceLayer.pdb
+D:\Projects\Github Repositories\HardwareStore\ServiceLayer\bin\Debug\net7.0\BusinessLayer.dll
+D:\Projects\Github Repositories\HardwareStore\ServiceLayer\bin\Debug\net7.0\DataLayer.dll
+D:\Projects\Github Repositories\HardwareStore\ServiceLayer\bin\Debug\net7.0\BusinessLayer.pdb
+D:\Projects\Github Repositories\HardwareStore\ServiceLayer\bin\Debug\net7.0\DataLayer.pdb
+D:\Projects\Github Repositories\HardwareStore\ServiceLayer\obj\Debug\net7.0\ServiceLayer.csproj.AssemblyReference.cache
+D:\Projects\Github Repositories\HardwareStore\ServiceLayer\obj\Debug\net7.0\ServiceLayer.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Github Repositories\HardwareStore\ServiceLayer\obj\Debug\net7.0\ServiceLayer.AssemblyInfoInputs.cache
+D:\Projects\Github Repositories\HardwareStore\ServiceLayer\obj\Debug\net7.0\ServiceLayer.AssemblyInfo.cs
+D:\Projects\Github Repositories\HardwareStore\ServiceLayer\obj\Debug\net7.0\ServiceLayer.csproj.CoreCompileInputs.cache
+D:\Projects\Github Repositories\HardwareStore\ServiceLayer\obj\Debug\net7.0\ServiceLayer.sourcelink.json
+D:\Projects\Github Repositories\HardwareStore\ServiceLayer\obj\Debug\net7.0\ServiceLayer.dll
+D:\Projects\Github Repositories\HardwareStore\ServiceLayer\obj\Debug\net7.0\refint\ServiceLayer.dll
+D:\Projects\Github Repositories\HardwareStore\ServiceLayer\obj\Debug\net7.0\ServiceLayer.pdb
+D:\Projects\Github Repositories\HardwareStore\ServiceLayer\obj\Debug\net7.0\ServiceLayer.genruntimeconfig.cache
+D:\Projects\Github Repositories\HardwareStore\ServiceLayer\obj\Debug\net7.0\ref\ServiceLayer.dll
+D:\Projects\Github Repositories\HardwareStore\ServiceLayer\obj\Debug\net7.0\ServiceL.3037F684.Up2Date
+C:\Users\Emo\Desktop\HardwareStore\ServiceLayer\bin\Debug\net7.0\ServiceLayer.deps.json
+C:\Users\Emo\Desktop\HardwareStore\ServiceLayer\bin\Debug\net7.0\ServiceLayer.runtimeconfig.json
+C:\Users\Emo\Desktop\HardwareStore\ServiceLayer\bin\Debug\net7.0\ServiceLayer.dll
+C:\Users\Emo\Desktop\HardwareStore\ServiceLayer\bin\Debug\net7.0\ServiceLayer.pdb
+C:\Users\Emo\Desktop\HardwareStore\ServiceLayer\bin\Debug\net7.0\BusinessLayer.dll
+C:\Users\Emo\Desktop\HardwareStore\ServiceLayer\bin\Debug\net7.0\DataLayer.dll
+C:\Users\Emo\Desktop\HardwareStore\ServiceLayer\bin\Debug\net7.0\BusinessLayer.pdb
+C:\Users\Emo\Desktop\HardwareStore\ServiceLayer\bin\Debug\net7.0\DataLayer.pdb
+C:\Users\Emo\Desktop\HardwareStore\ServiceLayer\obj\Debug\net7.0\ServiceLayer.csproj.AssemblyReference.cache
+C:\Users\Emo\Desktop\HardwareStore\ServiceLayer\obj\Debug\net7.0\ServiceLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Emo\Desktop\HardwareStore\ServiceLayer\obj\Debug\net7.0\ServiceLayer.AssemblyInfoInputs.cache
+C:\Users\Emo\Desktop\HardwareStore\ServiceLayer\obj\Debug\net7.0\ServiceLayer.AssemblyInfo.cs
+C:\Users\Emo\Desktop\HardwareStore\ServiceLayer\obj\Debug\net7.0\ServiceLayer.csproj.CoreCompileInputs.cache
+C:\Users\Emo\Desktop\HardwareStore\ServiceLayer\obj\Debug\net7.0\ServiceLayer.sourcelink.json
+C:\Users\Emo\Desktop\HardwareStore\ServiceLayer\obj\Debug\net7.0\ServiceL.3037F684.Up2Date
+C:\Users\Emo\Desktop\HardwareStore\ServiceLayer\obj\Debug\net7.0\ServiceLayer.dll
+C:\Users\Emo\Desktop\HardwareStore\ServiceLayer\obj\Debug\net7.0\refint\ServiceLayer.dll
+C:\Users\Emo\Desktop\HardwareStore\ServiceLayer\obj\Debug\net7.0\ServiceLayer.pdb
+C:\Users\Emo\Desktop\HardwareStore\ServiceLayer\obj\Debug\net7.0\ServiceLayer.genruntimeconfig.cache
+C:\Users\Emo\Desktop\HardwareStore\ServiceLayer\obj\Debug\net7.0\ref\ServiceLayer.dll

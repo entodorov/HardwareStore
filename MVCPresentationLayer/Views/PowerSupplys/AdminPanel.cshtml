@@ -1,0 +1,41 @@
+﻿@using BusinessLayer.Products
+@model IEnumerable<BusinessLayer.Products.PowerSupply>
+
+@{
+    ViewData["Title"] = "AdminPanel";
+}
+
+
+
+<link rel="stylesheet" href="~/css/CPUs/index.css" />
+
+
+
+
+    <a asp-area="" asp-controller="PowerSupplys" asp-action="Create" class="btn">Създай</a>
+
+
+<div class="container">
+    <div class="product-grid">
+        @foreach (PowerSupply item in Model)
+        {
+            <div class="product">
+                <img src="data:image;base64,@System.Convert.ToBase64String(item.Icon_img)" alt="Power Supply Image">
+                <h3 class="product-title">@item.Brand @item.Model</h3>
+                <div class="price">@item.Price лв.</div>
+                <div class="product-details">
+                    <span>Power Output: @item.Power W</span>
+                    <span>Efficiency Rating: @item.EfficiencyRating.ToString()</span>
+                    <span>Form Factor: @item.FormFactor.ToString()</span>
+
+                </div>
+                <a asp-action="Edit" asp-route-id="@item.Id" class="btn">Редактирай</a>
+            </div>
+        }
+    </div>
+</div>
+
+
+
+
+
